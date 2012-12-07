@@ -10,8 +10,8 @@ If a track is determined by an different program at runtime, a function name can
 ```
 TRACK SYMBOL DEFINITIONS
 ======================================================
-SEQ:		A,C,G,T      
-SIDD:		siddAnalysis:	SEQ	SCALE:	0.9
+SEQ:	A,C,G,T      
+SIDD:	siddAnalysis:	SEQ	SCALE:	0.9
 USER:	AA,1,2,NN   
-PWM:		REAL_NUMBER
+PWM:	REAL_NUMBER
 ```
