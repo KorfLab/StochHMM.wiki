@@ -1,4 +1,4 @@
-Transitions can have 3 types (STANDARD, LEXICAL, DISTRIBUTION).  
+Transitions can have 3 types (STANDARD, LEXICAL, DURATION).  
 
 ##STANDARD
 Standard transitions have a fixed probability associated with the transition.  We define standard transition as shown below.
