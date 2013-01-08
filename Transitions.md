@@ -82,6 +82,14 @@ To describe the outgoing transition we’d need to define a reciprocal transitio
 
 ```
 TRANSITION:	DURATION:	P(X)
+	ENTER:	DIFF_STATE
+		3	1
+		4	0.995
+		5	0.50
+		10	0.10
+		100	0.01
+		101	0￼
+TRANSITION:	DURATION:	P(X)
 	NEXT:		DIFF_STATE
 		3	0
 		4	0.05
