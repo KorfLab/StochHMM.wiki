@@ -38,6 +38,16 @@ If we want to define how the ambiguous characters are treated, we need to type A
 
 Scoring of ambiguous can be AVG, MAX, MIN, P(X) or LOG
 
+```
+TRANSITION:	LEXICAL:		P(X)
+	INTER:	SEQ
+		ORDER:	1	AMBIGUOUS: AVG
+0.996096	0.998151	0.998046	0.997835
+0.997860	0.997702	0.998058	0.997916
+0.997821	0.997921	0.997690	0.997879
+0.997816	0.997893	0.997766	0.996080
+```
+
 Lexical transition can also link to an emission function, which uses a lexical table and sequence to calculate the transition probability
 
 ```
