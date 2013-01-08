@@ -47,17 +47,19 @@ TRANSITION:	LEXICAL:		FUNCTION:  PWM2
 
 This defines a Transition to the state INTER using the SEQ track.   The transition probability is calculated using the PWM2 function
 
-DURATION
-Explicit Duration are dependent upon a length distribution.  The length will be calculated by tracing back until a set condition. Then that length will be used to calculate the transition probability.  The duration probabilities define the likelihood of a given duration for the traceback.
+##EXPLICIT DURATION
+Explicit duration are dependent upon a length distribution.  The length will be calculated by tracing back until a set condition. Then that length will be used to calculate the transition probability.  The duration probabilities define the likelihood of a given duration for the traceback.
 
 Here the transition to ENTER will try a traceback until the label of states is an “S”.  We can also define the traceback to be
+
+
 DIFF_STATE: Traceback until a different state is encountered
 TO_STATE:  Traceback until a state with given name is encountered
 TO_LABEL: Traceback until a state with given label is encountered
 TO_GFF: Traceback until a state with a given GFF description is encountered
 TO_START: Traceback to the start of the sequence
 
-   
+```   
 TRANSITION:	DURATION:	P(X)
 	ENTER:	DIFF_STATE
 		3	1
@@ -66,6 +68,7 @@ TRANSITION:	DURATION:	P(X)
 		10	0.10
 		100	0.01
 		101	0￼
+```
 
 This definition would define the transition to the ENTER state.  Anything less than 4 would be considered probability 1.0. And anything more than 100 would have a probability of zero. 
 
@@ -76,6 +79,8 @@ If position 101, ended with 0.1 then 102-> ∞ would also be 0.1
 If you want the probability of less than 3 to be zero, then you should define 2 as P(X) = 0.
 
 To describe the outgoing transition we’d need to define a reciprocal transition
+
+```
 TRANSITION:	DURATION:	P(X)
 	NEXT:		DIFF_STATE
 		3	0
@@ -84,9 +89,7 @@ TRANSITION:	DURATION:	P(X)
 		10	0.90
 		100	0.99
 		101	1￼
+```
 
-
-
-	
 ##END TRANSITIONS
 The ending state doesn’t contain any emissions or transitions from the state.   However, every state that has a possible transition to the end of the state must define a STANDARD transition to the END state.
