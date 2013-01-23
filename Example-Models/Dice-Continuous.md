@@ -4,6 +4,8 @@
 
 This model uses Continuous emission functions which are defined at compile time. 
 
+##Code added at Compile-Time
+
 ```
 //Defined PDF function for emissions. Return log of probability
 double fair(const double& val, const std::vector<double>& param){
@@ -21,13 +23,13 @@ double loaded(const double& val, const std::vector<double>& param){
 
 ...
 
-//Define State PDF functions
+//Define State PDF Functions names- Correspond with those found in the model
 StateFuncs functions;
 functions.assignPDFFunction("FAIR", *fair);
 functions.assignPDFFunction("LOADED", *loaded);
 
 ...
-//Import Dice Model and hand defined PDF functions
+//Import Dice Model and hand import model function defined PDF functions
 hmm.import(model_file,&functions);
 ...
 ```
@@ -83,7 +85,7 @@ EMISSION:	DICE: CONTINUOUS
 ##Sequence File
 
 ```
-@CHR1, 1,..1,0, TRACK_NAME:TRACK1,
+@Dice
 3,1,5,1,1,6,2,4,6,4,4,6,6,4,4,2,4,5,3,1,1,3,2,1,6,3,1,1,6,4,1,5,2,1,3,3,6,2,5,1,4,4,5,4,3,6,3,1,6,5,6,6,2,6,5,6,6,6,6,6,
 6,5,1,1,6,6,4,5,3,1,3,2,6,5,1,2,4,5,6,3,6,6,6,4,6,3,1,6,3,6,6,6,3,1,6,2,3,2,6,4,5,5,2,3,6,2,6,6,6,6,6,6,2,5,1,5,1,6,3,1,
 2,2,2,5,5,5,4,4,1,6,6,6,5,6,6,5,6,3,5,6,4,3,2,4,3,6,4,1,3,1,5,1,3,4,6,5,1,4,6,3,5,3,4,1,1,1,2,6,4,1,4,6,2,6,2,5,3,3,5,6,
