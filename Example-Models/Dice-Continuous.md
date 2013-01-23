@@ -30,7 +30,7 @@ functions.assignPDFFunction("LOADED", *loaded);
 //Import Dice Model and hand defined PDF functions
 hmm.import(model_file,&functions);
 ...
-``` 
+```
 
 ##MODEL FILE
 
