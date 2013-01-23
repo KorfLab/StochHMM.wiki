@@ -22,17 +22,24 @@ VALUES....
 ```
 EMISSION:	SEQ:	COUNTS	ORDER:	01	0	0	0
 ```
-The emission uses the SEQ track and the values provided are counts.   The order of dependence is set to zero.   The columns of the table following the emission should correlate with the order of the TRACK SYMBOLS.   Column 1 = A, Column 2 = C ....For higher order emissions the rows correlate with words.```EMISSION:	SEQ:	COUNTS	ORDER:	21	0	0	0	#Row AA1	0	0	0	#Row AC1	0	0	0	#Row AG1	0	0	0	#Row AT1	0	0	0	#Row CA1	0	0	0	#Row CC1	0	0	0	#Row CG	...1	0	0	0	#Row TT```Lexical tables can also have the word for easier reference, but the order of words must be maintained.  (They aren’t checked).   By default, StochHMM will reprint models in this format.
+
+The emission uses the SEQ track and the values provided are counts.   The order of dependence is set to zero.   The columns of the table following the emission should correlate with the order of the TRACK SYMBOLS.   Column 1 = A, Column 2 = C ....For higher order emissions the rows correlate with words.
+```EMISSION:	SEQ:	COUNTS	ORDER:	21	0	0	0	#Row AA1	0	0	0	#Row AC1	0	0	0	#Row AG1	0	0	0	#Row AT1	0	0	0	#Row CA1	0	0	0	#Row CC1	0	0	0	#Row CG	...1	0	0	0	#Row TT```Lexical tables can also have the word for easier reference, but the order of words must be maintained.  (They aren’t checked).   By default, StochHMM will reprint models in this format.
 
 Example of including row word definitions:
+
 ```EMISSION:	SEQ:	COUNTS	ORDER:	2@A	C	G	T@AA	1	0	0	0	#Row AA@AC	1	0	0	0	#Row AC@AG	1	0	0	0	#Row AG@AT	1	0	0	0	#Row AT@CA	1	0	0	0	#Row CA@CC	1	0	0	0	#Row CC@CG	1	0	0	0	#Row CG	...@TT	1	0	0	0	#Row TT```
 
+###Example Models
+
 ##Lexical Ambiguity
+
 Lexical Emissions also support ambiguity.  For example in nucleotide sequence, N could be either A,C,G,T/U.   If ambiguity is not defined for an emission, then all ambiguous characters will be set to P(X)=0.
 
 Ambiguous characters can be scored by either the emission: MIN, MAX, AVG, or assigned a constant value;
 
 ###Format:
+
 ```
 EMISSION:	TRACK_NAME:	VALUE_TYPE
 	ORDER:	ORDER_NUMBER	AMBIGUOUS: [SCORING_PARAMETERS]
@@ -41,32 +48,42 @@ VALUES....
 
 
 ###Example:
+
 ```
 EMISSION:	SEQ:	COUNTS
 	ORDER:	5	AMBIGUOUS:	P(X): 0.0002
 ...
 ```
+
 OR 
+
 ```
 EMISSION:	SEQ:	COUNTS
 	ORDER:	5	AMBIGUOUS:	LOG: -INF
 ```
+
 OR 
+
 ```
 EMISSION:	SEQ:	COUNTS
 	ORDER:	5	AMBIGUOUS:	AVG
-...
 ```
+
 OR 
+
 ```
 EMISSION:	SEQ:	COUNTS
 	ORDER:	5	AMBIGUOUS:	MIN
 ```
+
 OR 
+
 ```
 EMISSION:	SEQ:	COUNTS
 	ORDER:	5	AMBIGUOUS:	MAX
 ```
+
+###Example Models
 
 
 ##Lexical Function Emissions
@@ -75,26 +92,34 @@ A user can define a function to compute the emission probability and link this t
 The PWM_START function will be passed a std::string of the sequence for the defined Track and a size_t, which is the position currently being evaluated.
 
 ###Format
+
 ```
 EMISSION:	TRACK_NAME:		FUNCTION:	FUNCTION_NAME```
 
 ###Example
+
 ```
 EMISSION:	SEQ:		FUNCTION:	PWM_START```
+
+
+###Example Models
 
 
 ##REAL Number Emissions
 A REAL number emissions is a given real number value that the state emits, corresponding to a REAL_NUMBER track.  Values are considered to be natural log based when imported or created by Track functions. 
 
 ###Format
+
 ```
 EMISSION:	TRACK_NAME:		REAL_NUMBER
 ```
 
 ###Example
+
 ```
 EMISSION:	PWM:		REAL_NUMBER
 ```
+
 Where PWM is previously defined as a REAL_NUMBER track.
 
 
@@ -102,18 +127,38 @@ Where PWM is previously defined as a REAL_NUMBER track.
 The complement (1-P(X)) of a REAL_Number track can be used in the emission by specifiying 1-P(X) or COMPLEMENT
 
 ###Example
+
 ```
 EMISSION:	SIDD:		REAL_NUMBER	COMPLEMENT
 ```
 
+###Example Models
+
+
 ##Continuous PDF Emission
-A PDF emission uses a real number track and output probabilities based on a user-defined function.   That function could be a probability distribution function. ##Multi-emissions statesA state can emit multiple symbols (individually or jointly).  To define a multiple emission state in which the emissions are individually output, all that needs to be done is to include multiple emission definitions.
+
+A PDF emission uses a real number track and output probabilities based on a user-defined function.   That function could be a probability distribution function. 
+
+###Format
+
+
+###Example
+
+
+###Example Model
+
+##Multi-emissions statesA state can emit multiple symbols (individually or jointly).  To define a multiple emission state in which the emissions are individually output, all that needs to be done is to include multiple emission definitions.
 
 ###Independent Emissions
 Each emission probability is considered independent of the other.  So the final emission for the state will be the product of all emission probabilities.
 
-###Example```EMISSION:	SEQ:	COUNTS	ORDER:	01	0	0	0EMISSION:	USER:	COUNTS	ORDER:	01	0	0	0EMISSION:	SIDD:		REAL_NUMBER
+###Example
+
+
 ```
+EMISSION:	SEQ:	COUNTS	ORDER:	01	0	0	0EMISSION:	USER:	COUNTS	ORDER:	01	0	0	0EMISSION:	SIDD:		REAL_NUMBER
+```
+
 Here the state outputs three emissions.
 
 
@@ -141,6 +186,8 @@ The order of emissions can also differ for each track used.  For example, we may
 EMISSION:	SEQ,USER:	COUNTS	ORDER:	1,0
 @A1	A2	A3	A4	C1	C2	C3	C4	G1	G2	G3	G4	T1	T2	T3	T4@A	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0@C	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0@G	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0@T	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
 ```
+
+***
 
 #Emission Tag Function
 An Emission Tag Function is simply an additional function that can be linked with an emission.  When ever the emission is checked the fucntion will be called and return a value.
