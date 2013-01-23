@@ -1,3 +1,5 @@
+[Previous: Model Information](Model-Information)
+
 ##Track Symbol Definitions (Required)
 StochHMM digitizes the character or word to an integer value.  Track symbol definitions requires a name and symbols(characters or strings) used by the track. A track can have up to 255 discrete symbols, all symbols must be explicitly defined.  Characters or Strings of a track are not limited to 1 character, but can be any size.  See USER track below.
 
@@ -28,3 +30,5 @@ At runtime siddAnalysis will use SEQ sequence to determine the SIDD track values
 USER is an alphanumerical track with 4 symbols:  AA, 1, 2, and NN.
 
 PWM is a REAL_NUMBER track
+
+[Next: Ambiguous Symbol Definition](Ambiguous-Symbol-Definitions)
