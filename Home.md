@@ -1,15 +1,15 @@
 #StochHMM
 ##A flexible Hidden Markov Model Framework in C++
 
-1. [Introduction](Introduction)
-2. [Installation](Install)
-3. [Features](Features)
-4. [Developing a HMM using StochHMM](Developing-HMM-using-StochHMM)
+1. [Introduction](wiki/Introduction)
+2. [Installation](wiki/Install)
+3. [Features](wiki/Features)
+4. [Developing a HMM using StochHMM](wiki/Developing-HMM-using-StochHMM)
 5. File Formats
-	1. [Model File](Model-File)
-		1. [Model Information](Model-Information)
-		2. [Track Symbol Definitions](Track-Symbol-Definitions)
-			1. [Track Functions](Track-Functions)
+	1. [Model File](wiki/Model-File)
+		1. [Model Information](wiki/Model-Information)
+		2. [Track Symbol Definitions](wiki/Track-Symbol-Definitions)
+			1. [Track Functions](wiki/Track-Functions)
 		3. [Ambiguous Symbol Definitions](Ambiguous-Symbol-Definitions)
 		4. [Scaling Values](Scaling-Values)
 		5. [Templated States](Templated_States)
