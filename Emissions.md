@@ -9,7 +9,12 @@ Emissions must be defined after the Transition has been defined.
 
 Lexical emissions provide emissions for each character P(X=Char|Word).  They can have a higher order.  Higher orders increase the probability table by the power of ORDER+1.  For 4 characters in 5th order, the emissions table is 4^6 = 4096 cells.
 
-Emission values can be provided as counts, probabilities P(X), or natural log(P(x)).To specify the VALUE_TYPE include:	COUNTS for counts;	P(X) for probabilities	LOG for natural log probabilities
+Emission values can be provided as counts, probabilities P(X), or natural log(P(x)).
+
+To specify the VALUE_TYPE include:
+	COUNTS for counts;
+	P(X) for probabilities
+	LOG for natural log probabilities
 	
 ###Formatting:
 ```
@@ -20,15 +25,47 @@ VALUES....
 
 ###Example 
 ```
-EMISSION:	SEQ:	COUNTS	ORDER:	01	0	0	0
+EMISSION:	SEQ:	COUNTS
+	ORDER:	0
+1	0	0	0
 ```
 
-The emission uses the SEQ track and the values provided are counts.   The order of dependence is set to zero.   The columns of the table following the emission should correlate with the order of the TRACK SYMBOLS.   Column 1 = A, Column 2 = C ....For higher order emissions the rows correlate with words.
-```EMISSION:	SEQ:	COUNTS	ORDER:	21	0	0	0	#Row AA1	0	0	0	#Row AC1	0	0	0	#Row AG1	0	0	0	#Row AT1	0	0	0	#Row CA1	0	0	0	#Row CC1	0	0	0	#Row CG	...1	0	0	0	#Row TT```Lexical tables can also have the word for easier reference, but the order of words must be maintained.  (They aren’t checked).   By default, StochHMM will reprint models in this format.
+The emission uses the SEQ track and the values provided are counts.   The order of dependence is set to zero.   The columns of the table following the emission should correlate with the order of the TRACK SYMBOLS.   Column 1 = A, Column 2 = C ....
+
+For higher order emissions the rows correlate with words.
+
+```
+EMISSION:	SEQ:	COUNTS
+	ORDER:	2
+1	0	0	0	#Row AA
+1	0	0	0	#Row AC
+1	0	0	0	#Row AG
+1	0	0	0	#Row AT
+1	0	0	0	#Row CA
+1	0	0	0	#Row CC
+1	0	0	0	#Row CG
+	...
+1	0	0	0	#Row TT
+```
+
+Lexical tables can also have the word for easier reference, but the order of words must be maintained.  (They aren’t checked).   By default, StochHMM will reprint models in this format.
 
 Example of including row word definitions:
 
-```EMISSION:	SEQ:	COUNTS	ORDER:	2@A	C	G	T@AA	1	0	0	0	#Row AA@AC	1	0	0	0	#Row AC@AG	1	0	0	0	#Row AG@AT	1	0	0	0	#Row AT@CA	1	0	0	0	#Row CA@CC	1	0	0	0	#Row CC@CG	1	0	0	0	#Row CG	...@TT	1	0	0	0	#Row TT```
+```
+EMISSION:	SEQ:	COUNTS
+	ORDER:	2
+@A	C	G	T
+@AA	1	0	0	0	#Row AA
+@AC	1	0	0	0	#Row AC
+@AG	1	0	0	0	#Row AG
+@AT	1	0	0	0	#Row AT
+@CA	1	0	0	0	#Row CA
+@CC	1	0	0	0	#Row CC
+@CG	1	0	0	0	#Row CG
+	...
+@TT	1	0	0	0	#Row TT
+```
 
 ###Example Models
 
@@ -94,12 +131,14 @@ The PWM_START function will be passed a std::string of the sequence for the defi
 ###Format
 
 ```
-EMISSION:	TRACK_NAME:		FUNCTION:	FUNCTION_NAME```
+EMISSION:	TRACK_NAME:		FUNCTION:	FUNCTION_NAME
+```
 
 ###Example
 
 ```
-EMISSION:	SEQ:		FUNCTION:	PWM_START```
+EMISSION:	SEQ:		FUNCTION:	PWM_START
+```
 
 
 ###Example Models
@@ -147,7 +186,10 @@ A PDF emission uses a real number track and output probabilities based on a user
 
 ###Example Model
 
-##Multi-emissions statesA state can emit multiple symbols (individually or jointly).  To define a multiple emission state in which the emissions are individually output, all that needs to be done is to include multiple emission definitions.
+
+##Multi-emissions states
+
+A state can emit multiple symbols (individually or jointly).  To define a multiple emission state in which the emissions are individually output, all that needs to be done is to include multiple emission definitions.
 
 ###Independent Emissions
 Each emission probability is considered independent of the other.  So the final emission for the state will be the product of all emission probabilities.
@@ -156,7 +198,15 @@ Each emission probability is considered independent of the other.  So the final 
 
 
 ```
-EMISSION:	SEQ:	COUNTS	ORDER:	01	0	0	0EMISSION:	USER:	COUNTS	ORDER:	01	0	0	0EMISSION:	SIDD:		REAL_NUMBER
+EMISSION:	SEQ:	COUNTS
+	ORDER:	0
+1	0	0	0
+
+EMISSION:	USER:	COUNTS
+	ORDER:	0
+1	0	0	0
+
+EMISSION:	SIDD:		REAL_NUMBER
 ```
 
 Here the state outputs three emissions.
@@ -172,7 +222,8 @@ USER track has characters 1,2,3,4
 Then the joint emission probability for a state outputting A and 2 would be P(A and 2) 
 
 ```
-EMISSION:	SEQ,USER:	COUNTS	ORDER:	0,0
+EMISSION:	SEQ,USER:	COUNTS
+	ORDER:	0,0
 @A1	A2	A3	A4	C1	C2	C3	C4	G1	G2	G3	G4	T1	T2	T3	T4
 1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
 ```
@@ -183,8 +234,13 @@ The order of emissions can also differ for each track used.  For example, we may
 
  
 ```
-EMISSION:	SEQ,USER:	COUNTS	ORDER:	1,0
-@A1	A2	A3	A4	C1	C2	C3	C4	G1	G2	G3	G4	T1	T2	T3	T4@A	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0@C	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0@G	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0@T	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+EMISSION:	SEQ,USER:	COUNTS
+	ORDER:	1,0
+@A1	A2	A3	A4	C1	C2	C3	C4	G1	G2	G3	G4	T1	T2	T3	T4
+@A	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+@C	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+@G	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+@T	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
 ```
 
 ***
