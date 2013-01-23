@@ -4,7 +4,7 @@ The model is composed of multiple sections (Model Header Line, Model Information
 
 Divider lines shown as “====” or “####” are optional, but you’re encouraged to use them to make the model easier to read.
 
-*The first line of a model file must contain the header.*
+***The first line of a model file must contain the header.***
 
 #Model Header (Required)
 
