@@ -1,4 +1,7 @@
 # Model Information (Optional)
+
+[Previous: Model File](Model-File)
+
 Each model can contain a name, description, creation date information, creation commands, author, numerical attribute or range.  Any of the categories are optional.
 
 If a numerical attribute is assigned, a model function may be defined to choose the model based on the numerical attribute or Upper and Lower range. 
@@ -51,5 +54,5 @@ UPPER:	29
 LOWER:	20
 ```
 
-[Previous: Model File](Model-File)
+
 [Next: Track Symbol Definitions](Track-Symbol-Definitions)
