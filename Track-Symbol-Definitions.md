@@ -44,7 +44,7 @@ USER:	HOW,I,ARE,WE   PWM:	REAL_NUMBER
 
 
 
-##TRACK FUNCTION
+##TRACK FUNCTION (Compile Time Function)
 A Track Function can create a REAL_NUMBER track from a alphanumeric track, but must be defined at compile-time rather than at runtime.  
 
 ##FORMAT
