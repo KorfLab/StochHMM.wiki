@@ -3,6 +3,7 @@ A state can emit a single value or multiple values at each time point(see Multi-
 
 Emissions must be defined after the Transition has been defined.
 
+The emissions under an HMM will output a value between 0 and 1.   However, emission values will not be checked.
 
 ##Lexical Emission
 
@@ -15,6 +16,11 @@ To specify the VALUE_TYPE include:
 	COUNTS for counts;
 	P(X) for probabilities
 	LOG for natural log probabilities
+	
+When COUNTS are defined, rows will be converted to frequencies.
+P(X) and LOG values are not checked to see if the row total value is equal to 1.
+
+By providing P(X) or LOG values, the user can set probabilities that are more inline with a CRF rather than an HMM.
 	
 ###Formatting:
 ```
@@ -243,15 +249,23 @@ EMISSION:	SEQ,USER:	COUNTS
 @T	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
 ```
 
-***
 
-#Emission Tag Function
-An Emission Tag Function is simply an additional function that can be linked with an emission.  When ever the emission is checked the fucntion will be called and return a value.
+#Emission State Function
+An Emission State Function is simply an additional function that can be linked with an emission.  When ever the emission is checked or calculated the fucntion will be called and return a value.
 
+Emission State Function takes a pointer to a std::string to a track sequence, and a size_t value for current position.   This function could be used for linking the emission to a position weight matrix score or some upstream analysis that couldn’t be performed before hand.   In this way the HMM emission can be link to a long-range scanning function.
+
+The Emission State Function should be placed on the same line as the emission definitioin and is surrounded by square brackets.
+
+The functions output can be scaled by a constant value or by <SCALING VALUE> definition.
 
 ###Format
-
-
-
+```
+EMISSION DEFINITION	[ FUNCTION:	FUNCTION_NAME	TRACK: TRACK_NAME	SCALE: VALUE OR SCALING FUNCTION]
+```
 
 ###Example
+```
+EMISSION:	SEQ:	COUNTS	[FUNCTION: TestPWM		Track: SEQ	Scale: 0.5]
+```
+
