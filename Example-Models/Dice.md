@@ -5,17 +5,17 @@
 ##Model File
 ```
 #STOCHHMM MODEL FILE
-MODEL INFORMATION
+<MODEL INFORMATION>
 ======================================================
 MODEL_NAME:	CASINO DICE MODEL
 MODEL_DESCRIPTION:	Taken from CH3 Durbin/Eddy
 MODEL_CREATION_DATE:	August 28,2009
 
-TRACK SYMBOL DEFINITIONS
+<TRACK SYMBOL DEFINITIONS>
 ======================================================
 DICE:	1,2,3,4,5,6
 
-STATE DEFINITIONS
+<STATE DEFINITIONS>
 #############################################
 STATE:	
 	NAME:	INIT
