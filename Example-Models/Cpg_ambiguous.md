@@ -12,7 +12,7 @@ With added ambiguous character definitions
 <MODEL INFORMATION>
 ======================================================
 MODEL_NAME:	CpG
-MODEL_DESCRIPTION:	Taken from CH3 Durbin/Eddy 3.17
+MODEL_DESCRIPTION:	Taken from CH3 Durbin/Eddy 3.16, 3.17
 MODEL_CREATION_DATE:	August 28,2009
 
 
