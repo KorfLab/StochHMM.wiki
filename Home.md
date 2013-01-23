@@ -1,10 +1,10 @@
 #StochHMM
 ##A flexible Hidden Markov Model Framework in C++
 
-1. [Introduction]()
-2. [Installation]()
-3. [Features]()
-4. [Developing a HMM using StochHMM]()
+1. [Introduction](Introduction)
+2. [Installation](Install)
+3. [Features](Features)
+4. [Developing a HMM using StochHMM](Developing-HMM-using-StochHMM)
 5. File Formats
 	1. [Model File](Model-File)
 		1. [Model Information](Model-Information)
@@ -17,8 +17,8 @@
 			1. [Transitions](State-Transitions)
 			2. [Emissions]()
 			3. [Additional User-defined State Functions]()
-	2. [Sequence Files]()
-	3. [Models Files]()
-6. [Examples Model and Sequences]()
-7. [C++ Library]()
+	2. [Sequence Files](Sequence-Files)
+	3. [Models Files](Multiple-Model-File)
+6. [Examples Model and Sequences](Example-Models-and-Sequences)
+7. [C++ Library](C---Library)
 8. [Additional Resources]()
