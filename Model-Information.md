@@ -4,6 +4,8 @@ Each model can contain a name, description, creation date information, creation 
 If a numerical attribute is assigned, a model function may be defined to choose the model based on the numerical attribute or Upper and Lower range. 
 
 ###Format
+
+```
 MODEL INFORMATION
 ================================================
 NAME:	VALUE
@@ -15,6 +17,7 @@ NUM_ATTRIB:	VALUE
 UPPER:	VALUE
 LOWER:	VALUE
 ```
+
 NAME => Name of the model  
 DESCRIPTION => Description of the model  
 CREATION_DATE => Date that the model was created  
