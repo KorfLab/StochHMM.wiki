@@ -5,9 +5,10 @@ A state must define at least one transition for each state.  Transitions can be 
 ```
 TRANSITION:	TRANSITION_TYPE:	VALUE_TYPE
 	STATE_NAME:	VALUE OR TRACK_NAME OR TB_INFO
-``` 
+```
 
 VALUE_TYPE:  P(X) or LOG (natural log)
+
 STATE_NAME: Name of state that transition describes
 
 
