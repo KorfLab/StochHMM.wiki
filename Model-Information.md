@@ -1,6 +1,5 @@
-## Model Information (Optional)
-
 [Previous: Model File](Model-File)
+## Model Information (Optional)
 
 Each model can contain a name, description, creation date information, creation commands, author, numerical attribute or range.  Any of the categories are optional.
 
