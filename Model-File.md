@@ -9,7 +9,10 @@ Divider lines shown as “====” or “####” are optional, but you’re encou
 #Model Header (Required)
 
 ##Format
+
 ```
 #STOCHHMM MODEL FILE
 ```
 
+
+[Next: Model Information](Model-Information)
