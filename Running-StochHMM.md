@@ -132,6 +132,8 @@ L F F F F F F F F F F F
 >Dice	StochHMM	Fair	290	300	.	+ 
 ```
 
+***
+
 #Example of Stochastic Viterbi Decoding
 ##Example 1 Stochastic Viterbi Traceback with GFF Output
 
