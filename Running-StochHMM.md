@@ -33,3 +33,5 @@ Example: ./StochHMM -model Dice.hmm -seq Dice.fa -viterbi -gff
 
 Written by Paul Lott at University of California, Davis
 Please direct any questions, suggestions or bugs reports to Paul Lott at plott@ucdavis.edu
+
+[Next: Running Examples](Examples)
