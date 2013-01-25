@@ -1,4 +1,3 @@
-
 ##StochHMM - Stochastic Hidden Markov Model Framework
 
 ##Usage: StochHMM -model <model_file>  -seq <seq_file> [options]
@@ -8,18 +7,18 @@ Example: StochHMM -model Dice.hmm -seq Dice.fa -viterbi -gff
 
 	-help or -h		print usage statement
 
-Files: StochHMM requires a sequence file and a model file
+###Files: StochHMM requires a sequence file and a model file
 	-model <model file>		import model file
 	-seq <sequence file>		import sequence file in fasta format
 
-Non-stochastic Decoding:  Different algorithms available for decoding
+###Non-stochastic Decoding:  Different algorithms available for decoding
 	-viterbi		performs viterbi traceback
 	-nbest <int>		performs the N-best Viterbi and return # number of paths
 
-##Posterior Decoding:
+###Posterior Decoding:
 	-posterior		Calculates posterior probabilities
 
-##Stochastic Decoding
+###Stochastic Decoding
 	-stochastic <type> : Performs stochastic decoding using algorithm type. Must also set number of  repetitions
 		Types:
 			viterbi		 Uses viterbi scores to calculate stochastic traceback probabilities
@@ -28,7 +27,7 @@ Non-stochastic Decoding:  Different algorithms available for decoding
 
 	-repetitions <int>	Number of stochastic tracebacks to perform
 
-##Output options:
+###Output options:
 	-gff		prints path in GFF format
 	-path		prints state path according to state number
 	-label		prints state path as labels
