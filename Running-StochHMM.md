@@ -1,7 +1,7 @@
 ##StochHMM - Stochastic Hidden Markov Model Framework
 
 ##Usage: StochHMM -model <model_file>  -seq <seq_file> [options]
-Example: StochHMM -model Dice.hmm -seq Dice.fa -viterbi -gff
+Example: ./StochHMM -model Dice.hmm -seq Dice.fa -viterbi -gff
 
 ##Command Line options:
 
