@@ -26,3 +26,5 @@ $ make
 This uses the makefile to compile StochHMM binary and static library.  
 
 *The StochHMM make file uses g++ to compile the executable and library.  If you are using something other than g++, change line 159 of the makefile to the appropriate compiler.*
+
+[Next: Running StochHMM](Running-StochHMM)
