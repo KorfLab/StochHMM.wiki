@@ -5,8 +5,6 @@ Example: StochHMM -model Dice.hmm -seq Dice.fa -viterbi -gff
 
 ##Command Line options:
 
-	-help or -h		print usage statement
-
 ###Files: StochHMM requires a sequence file and a model file
 	-model <model file>		import model file
 	-seq <sequence file>		import sequence file in fasta format
