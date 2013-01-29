@@ -60,10 +60,10 @@
 |cauchy_pdf (double x, double x_o, double gamma)|CAUCHY|2|
 |gumbel_pdf (double x, double mu, double beta)|GUMBEL|2|
 |generalized_normal_pdf (double x,  mu,  alpha,  beta)|GENERALIZED_NORMAL|3|
-|hyperbolic_secant_pdf (double x),HYPERBOLIC_SECANT|0|
+|hyperbolic_secant_pdf (double x)|HYPERBOLIC_SECANT|0|
 |laplace_pdf (double x, double mu, double b)|LAPLACE|2|
 |logistic_pdf (double x, double mu, double s)|LOGISTIC|2|
-|standard_normal_pdf (double x),STANDARD_NORMAL|0|
+|standard_normal_pdf (double x)|STANDARD_NORMAL|0|
 |normal_pdf (double x, double mu, double sigma)|NORMAL|2|
 |students_t_pdf (double x, double v)|STUDENT_T|1|
 |gumbel_type_one_pdf (double x, double a, double b)|GUMBEL_TYPE_ONE|2|
