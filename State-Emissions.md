@@ -223,7 +223,7 @@ EMISSION:	DICE: CONTINUOUS	1-P(X)
 
 ##Multi-emissions states
 
-A state can emit multiple symbols (individually or jointly).  To define a multiple emission state in which the emissions are individually output, all that needs to be done is to include multiple emission definitions.
+A state can emit multiple symbols (individually or jointly).  To define a multiple emission state in which the emissions are individually output, all that needs to be done is to include multiple emission definitions. Currently, only multiple discrete emissions are supported.
 
 ###Independent Emissions
 Each emission probability is considered independent of the other.  So the final emission for the state will be the product of all emission probabilities.
