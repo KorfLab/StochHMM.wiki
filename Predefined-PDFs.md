@@ -1,6 +1,6 @@
 ##Univariate Discrete Distributions
 
-|Functions|Function Name|Parameters|
+|Functions|Emission Function Name|Parameters|
 | ------- |-------------|----------|
 |binomial_pdf (int k, int n,  p)|BINOMIAL|2|
 |beta_binomial_pdf (int k, int n,  a,  b)|BETA_BINOMIAL|3|
@@ -20,7 +20,7 @@
 
 ##Univariate Continuous Distributions
 
-|Functions|Function Name|Parameters|
+|Functions|Emission Function Name|Parameters|
 | ------- | ----------- | -------- |
 |arcsine_pdf ( x)|ARCSINE|0|
 |beta_pdf ( x,  a,  b)|BETA|2|
