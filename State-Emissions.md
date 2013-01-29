@@ -182,15 +182,42 @@ EMISSION:	SIDD:		REAL_NUMBER	COMPLEMENT
 
 ##Continuous PDF Emission
 
-A PDF emission uses a real number track and output probabilities based on a user-defined function.   That function could be a probability distribution function. 
+A PDF emission uses a real number track and output probabilities based on a function.   That function could be a probability distribution function or any user-defined function. 
+
+StochHMM has a few pre-defined probability distribution functions. For a list of distributions and the required parameters, see [Probability Distribution Functions]()
 
 ###Format
-
+```
+EMISSION:	TRACK_NAME: CONTINUOUS
+	PDF: PDF_FUNCTION_NAME	PARAMETERS: PARAMETERS COMMA SEPARATED
+```
 
 ###Example
-
+```
+EMISSION:	DICE: CONTINUOUS
+	PDF: FAIR	PARAMETERS: 1,2,3,4,5
+```
 
 ###Example Model
+See [Dice_Continuous.hmm]()
+
+###Compliment of PDF
+####Example
+```
+EMISSION:	DICE: CONTINUOUS	COMPLEMENT
+	PDF: FAIR	PARAMETERS: 1,2,3,4,5
+```
+OR
+
+```
+EMISSION:	DICE: CONTINUOUS	1-P(X)
+	PDF: FAIR	PARAMETERS: 1,2,3,4,5
+```
+
+
+
+
+***
 
 
 ##Multi-emissions states
@@ -268,4 +295,3 @@ EMISSION DEFINITION	[ FUNCTION:	FUNCTION_NAME	TRACK: TRACK_NAME	SCALE: VALUE OR 
 ```
 EMISSION:	SEQ:	COUNTS	[FUNCTION: TestPWM		Track: SEQ	Scale: 0.5]
 ```
-
