@@ -1,4 +1,4 @@
-Table of PDF functions
+##Univariate Discrete Distributions
 
 |Functions|Function Name|Parameters|
 | ------- |-------------|----------|
@@ -16,6 +16,60 @@ Table of PDF functions
 |yule_simon_pdf (int k,  p)"|YULE_SIMON|1|
 |zipf_pdf (int k, int N,  s)|ZIPF|2|
 |zipf_mandelbrot_pdf (int k, int N,  s,  q)|ZIPF-MANDELBROT|3|
+
+
+##Univariate Continuous Distributions|
+|Functions|Function Name|Parameters||
+| ------- | ----------- | -------- ||
+|arcsine_pdf ( x)|ARCSINE|0|
+|beta_pdf ( x,  a,  b)|BETA|2|
+|logit_normal_pdf ( x,  mu,  sigma)|LOGIT_NORMAL|2|
+|continuous_uniform_pdf ( x,  a,  b)|CONTINUOUS_UNIFORM|2|
+|kumaraswamy_pdf ( x,  a,  b)|KUMARASWAMY|2|
+|raised_cosine_pdf ( x,  mu,  s)|RAISED_COSINE|2|
+|triangular_pdf ( x,  a,  b,  c)|TRIANGULAR|3|
+|truncated_normal_pdf ( x,  mu,  sd,  a,  b)|TRUNCATED_NORMAL|4|
+|u_quadratic_pdf ( x,  a,  b)|U_QUADRATIC|2|
+|wigner_semicircle_pdf ( x,  r)|WIGNER_SEMICIRCLE|1|
+|beta_prime_pdf ( x,  a,  b)|BETA_PRIME|2|
+|chi_pdf ( x,  k)|CHI|1|
+|chi_squared_pdf ( x,  k)|CHI_SQUARED|1|
+|inverse_chi_squared_pdf ( x,  v)|INVERSE_CHI_SQUARED|1|
+|scaled_inverse_chi_squared_pdf ( x,  v,  sigma_sqrd)|SCALED_INVERSE_CHI_SQUARED|2|
+|dagum_pdf ( x,  p,  a,  b)|DAGUM|3|
+|exponential_pdf ( x,  lambda)|EXPONENTIAL|1|
+|f_pdf ( x,  d1,  d2)|F_DIST|2|
+|fishers_z_pdf ( x,  d1,  d2)|FISHERS_Z|2|
+|folded_normal_pdf ( x,  mu,  sigma_sqrd)|FOLDED_NORMAL|3|
+|frechet_pdf ( x,  alpha,  s,  m)|FRECHET|3|
+|gamma_pdf ( x,  alpha,  beta)|GAMMA|2|
+|inv_gamma_pdf ( x,  alpha,  beta)|INVERSE_GAMMA|2|
+|half_normal_pdf ( x,  sigma)|HALF_NORMAL|1|
+|inv_gaussian_pdf ( x,  mu,  lambda)|INVERSE_GAUSSIAN|2|
+|levy_pdf ( x,  mu,  scale)|LEVY|2|
+|log_cauchy_pdf ( x,  mu,  sigma)|LOG_CAUCHY|2|
+|log_laplace_pdf ( x,  mu,  b)|LOG_LAPLACE|2|
+|log_logistic_pdf ( x,  a,  b)|LOG_LOGISTIC|2|
+|log_normal_pdf ( x,  mu,  sigma_sqrd)|LOG_NORMAL|2|
+|pareto_pdf ( x,  alpha,  x_m)|PARETO|2|
+|nakagami_pdf ( x,  mu,  w)|NAKAGAMI|2|
+|rayleigh_pdf ( x,  sigma)|RAYLEIGH|1|
+|gumbel_type_two_pdf ( x,  a,  b)|GUMBEL_TYPE_TWO|2|
+|weibull_distribution ( x,  lambda,  k)|WEIBULL|2|
+|cauchy_pdf ( x,  x_o,  gamma)|CAUCHY|2|
+|gumbel_pdf ( x,  mu,  beta)|GUMBEL|2|
+|generalized_normal_pdf ( x,  mu,  alpha,  beta)|GENERALIZED_NORMAL|3|
+|hyperbolic_secant_pdf ( x),HYPERBOLIC_SECANT|0|
+|laplace_pdf ( x,  mu,  b)|LAPLACE|2|
+|logistic_pdf ( x,  mu,  s)|LOGISTIC|2|
+|standard_normal_pdf ( x),STANDARD_NORMAL|0|
+|normal_pdf ( x,  mu,  sigma)|NORMAL|2|
+|students_t_pdf ( x,  v)|STUDENT_T|1|
+|gumbel_type_one_pdf ( x,  a,  b)|GUMBEL_TYPE_ONE|2|
+|generalized_extreme_value_pdf ( x,  mu,  sigma,  xi)|GENERALIZED_EXTREME_VALUE|3|
+|generalized_pareto_pdf ( x,  mu,  sigma,  xi)|GENERALIZED_PARETO|3|
+
+
 
 #List of Probability Distribution Function (PDF.h and PDF.cpp)
 
