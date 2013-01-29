@@ -2,73 +2,73 @@
 
 |Functions|Emission Function Name|Parameters|
 | ------- |-------------|----------|
-|binomial_pdf (int k, int n,  p)|BINOMIAL|2|
-|beta_binomial_pdf (int k, int n,  a,  b)|BETA_BINOMIAL|3|
-|degenerate_pdf ( value,  k)|DEGENERATE|1|
+|binomial_pdf (int k, int n, double p)|BINOMIAL|2|
+|beta_binomial_pdf (int k, int n, double a, double b)|BETA_BINOMIAL|3|
+|degenerate_pdf ( double value, double k)|DEGENERATE|1|
 |discrete_uniform_pdf (int position, int a, int b)|DISCRETE_UNIFORM|2|
 |hypergeometric_pdf (int k, int n, int N, int m)|HYPERGEOMETRIC|3|
-|beta_negative_binomial_pdf (int k, int n,  a,  b)|BETA_NEGATIVE_BINOMIAL|3|
-|maxwell_boltzman_pdf ( x,  a)|MAXWELL_BOLTZMAN|1|
-|geometric_pdf (int k,  p)|GEOMETRIC|1|
-|logarithmic_pdf (int k,  p)|LOGARITHMIC|1|
-|negative_binomial_pdf (int k, int r,  p)|NEGATIVE_BINOMIAL|2|
-|poisson_pdf (int k,  lambda)|POISSON|1|
-|yule_simon_pdf (int k,  p)"|YULE_SIMON|1|
-|zipf_pdf (int k, int N,  s)|ZIPF|2|
-|zipf_mandelbrot_pdf (int k, int N,  s,  q)|ZIPF-MANDELBROT|3|
+|beta_negative_binomial_pdf (int k, int n, double a, double b)|BETA_NEGATIVE_BINOMIAL|3|
+|maxwell_boltzman_pdf ( x, double a)|MAXWELL_BOLTZMAN|1|
+|geometric_pdf (int k, double p)|GEOMETRIC|1|
+|logarithmic_pdf (int k, double p)|LOGARITHMIC|1|
+|negative_binomial_pdf (int k, int r, double p)|NEGATIVE_BINOMIAL|2|
+|poisson_pdf (int k, double lambda)|POISSON|1|
+|yule_simon_pdf (int k, double p)|YULE_SIMON|1|
+|zipf_pdf (int k, int N, double s)|ZIPF|2|
+|zipf_mandelbrot_pdf (int k, int N, double s, double q)|ZIPF-MANDELBROT|3|
 
 
 ##Univariate Continuous Distributions
 
 |Functions|Emission Function Name|Parameters|
 | ------- | ----------- | -------- |
-|arcsine_pdf ( x)|ARCSINE|0|
-|beta_pdf ( x,  a,  b)|BETA|2|
-|logit_normal_pdf ( x,  mu,  sigma)|LOGIT_NORMAL|2|
-|continuous_uniform_pdf ( x,  a,  b)|CONTINUOUS_UNIFORM|2|
-|kumaraswamy_pdf ( x,  a,  b)|KUMARASWAMY|2|
-|raised_cosine_pdf ( x,  mu,  s)|RAISED_COSINE|2|
-|triangular_pdf ( x,  a,  b,  c)|TRIANGULAR|3|
-|truncated_normal_pdf ( x,  mu,  sd,  a,  b)|TRUNCATED_NORMAL|4|
-|u_quadratic_pdf ( x,  a,  b)|U_QUADRATIC|2|
-|wigner_semicircle_pdf ( x,  r)|WIGNER_SEMICIRCLE|1|
-|beta_prime_pdf ( x,  a,  b)|BETA_PRIME|2|
-|chi_pdf ( x,  k)|CHI|1|
-|chi_squared_pdf ( x,  k)|CHI_SQUARED|1|
-|inverse_chi_squared_pdf ( x,  v)|INVERSE_CHI_SQUARED|1|
-|scaled_inverse_chi_squared_pdf ( x,  v,  sigma_sqrd)|SCALED_INVERSE_CHI_SQUARED|2|
-|dagum_pdf ( x,  p,  a,  b)|DAGUM|3|
-|exponential_pdf ( x,  lambda)|EXPONENTIAL|1|
-|f_pdf ( x,  d1,  d2)|F_DIST|2|
-|fishers_z_pdf ( x,  d1,  d2)|FISHERS_Z|2|
-|folded_normal_pdf ( x,  mu,  sigma_sqrd)|FOLDED_NORMAL|3|
-|frechet_pdf ( x,  alpha,  s,  m)|FRECHET|3|
-|gamma_pdf ( x,  alpha,  beta)|GAMMA|2|
-|inv_gamma_pdf ( x,  alpha,  beta)|INVERSE_GAMMA|2|
-|half_normal_pdf ( x,  sigma)|HALF_NORMAL|1|
-|inv_gaussian_pdf ( x,  mu,  lambda)|INVERSE_GAUSSIAN|2|
-|levy_pdf ( x,  mu,  scale)|LEVY|2|
-|log_cauchy_pdf ( x,  mu,  sigma)|LOG_CAUCHY|2|
-|log_laplace_pdf ( x,  mu,  b)|LOG_LAPLACE|2|
-|log_logistic_pdf ( x,  a,  b)|LOG_LOGISTIC|2|
-|log_normal_pdf ( x,  mu,  sigma_sqrd)|LOG_NORMAL|2|
-|pareto_pdf ( x,  alpha,  x_m)|PARETO|2|
-|nakagami_pdf ( x,  mu,  w)|NAKAGAMI|2|
-|rayleigh_pdf ( x,  sigma)|RAYLEIGH|1|
-|gumbel_type_two_pdf ( x,  a,  b)|GUMBEL_TYPE_TWO|2|
-|weibull_distribution ( x,  lambda,  k)|WEIBULL|2|
-|cauchy_pdf ( x,  x_o,  gamma)|CAUCHY|2|
-|gumbel_pdf ( x,  mu,  beta)|GUMBEL|2|
-|generalized_normal_pdf ( x,  mu,  alpha,  beta)|GENERALIZED_NORMAL|3|
-|hyperbolic_secant_pdf ( x),HYPERBOLIC_SECANT|0|
-|laplace_pdf ( x,  mu,  b)|LAPLACE|2|
-|logistic_pdf ( x,  mu,  s)|LOGISTIC|2|
-|standard_normal_pdf ( x),STANDARD_NORMAL|0|
-|normal_pdf ( x,  mu,  sigma)|NORMAL|2|
-|students_t_pdf ( x,  v)|STUDENT_T|1|
-|gumbel_type_one_pdf ( x,  a,  b)|GUMBEL_TYPE_ONE|2|
-|generalized_extreme_value_pdf ( x,  mu,  sigma,  xi)|GENERALIZED_EXTREME_VALUE|3|
-|generalized_pareto_pdf ( x,  mu,  sigma,  xi)|GENERALIZED_PARETO|3|
+|arcsine_pdf ( double x)|ARCSINE|0|
+|beta_pdf (double x, double a, double b)|BETA|2|
+|logit_normal_pdf (double x, double mu, double sigma)|LOGIT_NORMAL|2|
+|continuous_uniform_pdf (double x, double a, double b)|CONTINUOUS_UNIFORM|2|
+|kumaraswamy_pdf (double x, double a, double b)|KUMARASWAMY|2|
+|raised_cosine_pdf (double x, double mu, double s)|RAISED_COSINE|2|
+|triangular_pdf (double x, double a, double b, double c)|TRIANGULAR|3|
+|truncated_normal_pdf (double x, double mu, double sd, double a, double b)|TRUNCATED_NORMAL|4|
+|u_quadratic_pdf (double x, double a, double b)|U_QUADRATIC|2|
+|wigner_semicircle_pdf (double x, double r)|WIGNER_SEMICIRCLE|1|
+|beta_prime_pdf (double x, double a, double b)|BETA_PRIME|2|
+|chi_pdf (double x, double k)|CHI|1|
+|chi_squared_pdf (double x, double k)|CHI_SQUARED|1|
+|inverse_chi_squared_pdf (double x, double v)|INVERSE_CHI_SQUARED|1|
+|scaled_inverse_chi_squared_pdf (double x, double v, double sigma_sqrd)|SCALED_INVERSE_CHI_SQUARED|2|
+|dagum_pdf (double x, double p, double a, double b)|DAGUM|3|
+|exponential_pdf (double x, double lambda)|EXPONENTIAL|1|
+|f_pdf (double x, double d1, double d2)|F_DIST|2|
+|fishers_z_pdf (double x, double d1, double d2)|FISHERS_Z|2|
+|folded_normal_pdf (double x, double mu, double sigma_sqrd)|FOLDED_NORMAL|3|
+|frechet_pdf (double x, double alpha, double s, double m)|FRECHET|3|
+|gamma_pdf (double x, double alpha, double beta)|GAMMA|2|
+|inv_gamma_pdf (double x, double alpha, double beta)|INVERSE_GAMMA|2|
+|half_normal_pdf (double x, double sigma)|HALF_NORMAL|1|
+|inv_gaussian_pdf (double x, double mu, double lambda)|INVERSE_GAUSSIAN|2|
+|levy_pdf (double x, double mu, double scale)|LEVY|2|
+|log_cauchy_pdf (double x, double mu, double sigma)|LOG_CAUCHY|2|
+|log_laplace_pdf (double x, double mu, double b)|LOG_LAPLACE|2|
+|log_logistic_pdf (double x, double a, double b)|LOG_LOGISTIC|2|
+|log_normal_pdf (double x, double mu, double sigma_sqrd)|LOG_NORMAL|2|
+|pareto_pdf (double x, double alpha, double x_m)|PARETO|2|
+|nakagami_pdf (double x, double mu, double w)|NAKAGAMI|2|
+|rayleigh_pdf (double x, double sigma)|RAYLEIGH|1|
+|gumbel_type_two_pdf (double x, double a, double b)|GUMBEL_TYPE_TWO|2|
+|weibull_distribution (double x, double lambda, double k)|WEIBULL|2|
+|cauchy_pdf (double x, double x_o, double gamma)|CAUCHY|2|
+|gumbel_pdf (double x, double mu, double beta)|GUMBEL|2|
+|generalized_normal_pdf (double x,  mu,  alpha,  beta)|GENERALIZED_NORMAL|3|
+|hyperbolic_secant_pdf (double x),HYPERBOLIC_SECANT|0|
+|laplace_pdf (double x, double mu, double b)|LAPLACE|2|
+|logistic_pdf (double x, double mu, double s)|LOGISTIC|2|
+|standard_normal_pdf (double x),STANDARD_NORMAL|0|
+|normal_pdf (double x, double mu, double sigma)|NORMAL|2|
+|students_t_pdf (double x, double v)|STUDENT_T|1|
+|gumbel_type_one_pdf (double x, double a, double b)|GUMBEL_TYPE_ONE|2|
+|generalized_extreme_value_pdf (double x, double mu, double sigma, double xi)|GENERALIZED_EXTREME_VALUE|3|
+|generalized_pareto_pdf (double x, double mu, double sigma, double xi)|GENERALIZED_PARETO|3|
 
 
 
