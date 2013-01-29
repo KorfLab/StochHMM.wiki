@@ -18,9 +18,10 @@
 |zipf_mandelbrot_pdf (int k, int N,  s,  q)|ZIPF-MANDELBROT|3|
 
 
-##Univariate Continuous Distributions|
-|Functions|Function Name|Parameters||
-| ------- | ----------- | -------- ||
+##Univariate Continuous Distributions
+
+|Functions|Function Name|Parameters|
+| ------- | ----------- | -------- |
 |arcsine_pdf ( x)|ARCSINE|0|
 |beta_pdf ( x,  a,  b)|BETA|2|
 |logit_normal_pdf ( x,  mu,  sigma)|LOGIT_NORMAL|2|
