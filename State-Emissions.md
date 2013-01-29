@@ -184,7 +184,8 @@ EMISSION:	SIDD:		REAL_NUMBER	COMPLEMENT
 
 A PDF emission uses a real number track and output probabilities based on a function.   That function could be a probability distribution function or any user-defined function. 
 
-StochHMM has a few pre-defined probability distribution functions. For a list of pre-defined distributions, ```PDF_FUNCTION_NAME``` and the required parameters, see [Probability Distribution Functions](Predefined-PDFs)
+StochHMM has a few pre-defined probability distribution functions. For a list of pre-defined distributions, ```PDF_FUNCTION_NAME``` and the required parameters, see [Probability Distribution Functions](Predefined-PDFs).  The order of parameters must match the PDF function order. If more parameters than necessary are defined, these will be ignored.
+
 
 ###Format
 ```
