@@ -1,6 +1,21 @@
 Table of PDF functions
 
-
+|Functions|Function Name|Parameters|
+| ------- |-------------|----------|
+|binomial_pdf (int k, int n,  p)|BINOMIAL|2|
+|beta_binomial_pdf (int k, int n,  a,  b)|BETA_BINOMIAL|3|
+|degenerate_pdf ( value,  k)|DEGENERATE|1|
+|discrete_uniform_pdf (int position, int a, int b)|DISCRETE_UNIFORM|2|
+|hypergeometric_pdf (int k, int n, int N, int m)|HYPERGEOMETRIC|3|
+|beta_negative_binomial_pdf (int k, int n,  a,  b)|BETA_NEGATIVE_BINOMIAL|3|
+|maxwell_boltzman_pdf ( x,  a)|MAXWELL_BOLTZMAN|1|
+|geometric_pdf (int k,  p)|GEOMETRIC|1|
+|logarithmic_pdf (int k,  p)|LOGARITHMIC|1|
+|negative_binomial_pdf (int k, int r,  p)|NEGATIVE_BINOMIAL|2|
+|poisson_pdf (int k,  lambda)|POISSON|1|
+|yule_simon_pdf (int k,  p)"|YULE_SIMON|1|
+|zipf_pdf (int k, int N,  s)|ZIPF|2|
+|zipf_mandelbrot_pdf (int k, int N,  s,  q)|ZIPF-MANDELBROT|3|
 
 #List of Probability Distribution Function (PDF.h and PDF.cpp)
 
