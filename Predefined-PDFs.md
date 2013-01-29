@@ -6,6 +6,7 @@ Table of PDF functions
 
 
 ###Univariate Discrete Distributions
+```
 double 	StochHMM::binomial_pdf (int k, int n, double p)
 double 	StochHMM::beta_binomial_pdf (int k, int n, double a, double b)
 double 	StochHMM::degenerate_pdf (double value, double k)
@@ -21,8 +22,10 @@ double 	StochHMM::poisson_pdf (int k, double lambda)
 double 	StochHMM::yule_simon_pdf (int k, double p)
 double 	StochHMM::zipf_pdf (int k, int N, double s)
 double 	StochHMM::zipf_mandelbrot_pdf (int k, int N, double s, double q)
+```
 
 ###Univariate Continuous Distributions
+```
 double 	StochHMM::arcsine_pdf (double x)
 double 	StochHMM::beta_pdf (double x, double a, double b)
 double 	StochHMM::logit_normal_pdf (double x, double mu, double sigma)
@@ -70,14 +73,17 @@ double 	StochHMM::students_t_pdf (double x, double v)
 double 	StochHMM::gumbel_type_one_pdf (double x, double a, double b)
 double 	StochHMM::generalized_extreme_value_pdf (double x, double mu, double sigma, double xi)
 double 	StochHMM::generalized_pareto_pdf (double x, double mu, double sigma, double xi)
+```
 
 ###Multivariate Distributions
+```
 double 	StochHMM::dirichlet_pdf (std::vector< double > &x, std::vector< double > &alpha)
 double 	StochHMM::multivariate_ewens_pdf (std::vector< double > &x, double theta)
-
+```
 
 ##Overloaded Functions for use with StochHMM::StateFuncs
 ###Univariate Discrete Distributions
+```
 double 	StochHMM::binomial_pdf (const double k, const std::vector< double > *param)
 double 	StochHMM::beta_binomial_pdf (const double k, const std::vector< double > *param)
 double 	StochHMM::degenerate_pdf (const double value, const std::vector< double > *param)
@@ -92,8 +98,9 @@ double 	StochHMM::poisson_pdf (const double k, const std::vector< double > *para
 double 	StochHMM::yule_simon_pdf (const double k, const std::vector< double > *param)
 double 	StochHMM::zipf_pdf (const double k, const std::vector< double > *param)
 double 	StochHMM::zipf_mandelbrot_pdf (const double k, const std::vector< double > *param)
-
+```
 ###Univariate Continuous Distributions
+```
 double 	StochHMM::arcsine_pdf (const double x, const std::vector< double > *param)
 double 	StochHMM::beta_pdf (const double x, const std::vector< double > *param)
 double 	StochHMM::logit_normal_pdf (const double x, const std::vector< double > *param)
@@ -141,3 +148,4 @@ double 	StochHMM::students_t_pdf (const double x, const std::vector< double > *p
 double 	StochHMM::gumbel_type_one_pdf (const double x, const std::vector< double > *param)
 double 	StochHMM::generalized_extreme_value_pdf (const double x, const std::vector< double > *param)
 double 	StochHMM::generalized_pareto_pdf (const double x, const std::vector< double > *param)
+```
