@@ -4,9 +4,9 @@ If ambiguous characters or symbols are not defined then StochHMM will interpret 
 
 If ambiguous characters are defined, then the first defined ambiguous symbol will be used as the default ambiguous character. This means if an unknown symbol is present but doesn't match any of the other characters, then it will be assigned the default value. If we encountered an “Q” in the example below, it would be interpreted as an N.
 
-In addition to defining the ambiguous characters, each state must have an AMBIGUOUS tag in the emission definition in order for ambiguous characters to be emitted from the state.[See State Emissions](State-Emissions)
+In addition to defining the ambiguous characters, each state must have an **AMBIGUOUS** tag in the emission definition in order for ambiguous characters to be emitted from the state.[See State Emissions](State-Emissions)
 
-If AMBIGUOUS SYMBOL DEFINITION is missing from the model, then ambiguous characters will not be allowed, even if an individual state is set to allow Ambiguous Characters.
+If **AMBIGUOUS SYMBOL DEFINITION** is missing from the model, then ambiguous characters will not be allowed, even if an individual state is set to allow Ambiguous Characters.
 
 ###Format
 
