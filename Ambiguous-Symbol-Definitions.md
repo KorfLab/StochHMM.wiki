@@ -37,8 +37,8 @@ The cost of using ambiguous characters is accrued at the time the model is impor
 
 Therefore:
 
-1. If the sequences your are analyzing dont have all the ambiguous character, don't define them all.  
+1. If the sequences your are analyzing dont have all the ambiguous characters, don't define them all.  
 
-2. If need to treat any unknown character as an ambiguous character.  The first ambiguous characters will be used for any unknowns. 
+2. If you need to treat all unknown character as an ambiguous character, define one ambiguous characters.  By design the first ambiguous character will be used for all unknowns. 
 
 [Next: Scaling Values](Scaling-Values)
