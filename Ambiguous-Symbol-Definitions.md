@@ -1,6 +1,6 @@
 [Previous: Track Symbol Definitions](Track-Symbol-Definitions)
 ##Ambiguous Track Symbol Definitions (Optional)
-If ambiguous characters or symbols are not defined then StochHMM will interpret any undefined symbol as an unknown character.  This will cause the model to not function properly.  
+If ambiguous characters or symbols are not defined then StochHMM will interpret any undefined symbol as an unknown character.  This will cause the model to not be able to find a valid path through the sequence.  
 
 If ambiguous characters are defined, then the first defined ambiguous symbol will be used as the default ambiguous character. This means if an unknown symbol is present but doesn't match any of the other characters, then it will be assigned the default value. If we encountered an “Q” in the example below, it would be interpreted as an N.
 
