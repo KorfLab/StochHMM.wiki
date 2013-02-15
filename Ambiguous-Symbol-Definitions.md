@@ -33,4 +33,12 @@ M = A or C
 SEQ: N[A,C,G,T],R[A,G],Y[C,T],S[G,C],W[A,T],K[G,T],M[A,C],B[C,G,T]
 ```
 
+The cost of using ambiguous characters is accrued at the time the model is imported.  The model will calculate emission values for all of the ambiguous characters at the time the model is imported.  Defining N,R,Y,S,W,K,M,B will greatly increase the size of the emission table.   
+
+Therefore:
+
+1. If the sequences your are analyzing dont have all the ambiguous character, don't define them all.  
+
+2. If need to treat any unknown character as an ambiguous character.  The first ambiguous characters will be used for any unknowns. 
+
 [Next: Scaling Values](Scaling-Values)
