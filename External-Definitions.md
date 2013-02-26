@@ -1,4 +1,5 @@
 #External Definitions
+[Previous: Sequence Files](Sequence-Files)
 An external definitions is a definition of a weight or explicit emission state for a particular sequence.   It can be a weighting of a states within a region of sequence.  Or a explicit definition of the states that will be used.   
 
 Weightings will be applied to the emissions of the states at the current position.   If the path of the model doesn't pass through the given state at the positions defined the weight will not be applied to those positions. 
