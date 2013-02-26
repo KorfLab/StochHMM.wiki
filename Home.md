@@ -13,7 +13,7 @@
 		2. [Track Symbol Definitions](wiki/Track-Symbol-Definitions)
 			1. [Track Functions](wiki/Track-Functions)
 		3. [Ambiguous Symbol Definitions](wiki/Ambiguous-Symbol-Definitions)
-		4. [Scaling Values](wiki/Scaling-Values)
+		4. [Scaling Values](wiki/Scaling-Functions)
 		5. [Templated States](wiki/Templated_States)
 		6. [State Definitions](wiki/State-Definitions)
 			1. [Transitions](wiki/State-Transitions)
