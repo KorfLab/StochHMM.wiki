@@ -20,6 +20,7 @@
 			2. [Emissions](wiki/State-Emissions)
 			3. [Additional User-defined State Functions](wiki/State-Functions)
 	2. [Sequence Files](wiki/Sequence-Files)
+		1. [External Definitions](wiki/External-Definitions)
 	3. [Models Files](wiki/Multiple-Model-File)
 7. [Examples Model and Sequences](wiki/Example-Models-and-Sequences)
 8. [C++ Library](wiki/C---Library)
