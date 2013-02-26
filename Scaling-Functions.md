@@ -5,13 +5,20 @@ Section is define in the header section of the model before the STATE definition
 Each **SCALE** defines a function that can be used throughout the model to scale values received by external functions.
 
 **SCALE:** Definition of scaling function name (must be unique)
+
 **VALUE:** Definition of x values
+
 **SCALED:** Definition of transformed scores f(x)
 
-Optional:
+
+**Optional:**
+
 **MIN_VALUE:** Define the minimum value allowed.  Any value lower will use the minimum
+
 **MIN_SCALED:** Define the score to be used when MIN_VALUE is passed.
+
 **MAX_VALUE:** Define the maximum value allowed.  Any value higher will use this value.
+
 **MAX_SCALED:** Define the score to be used when MAX_VALUE is passed.
 
 
