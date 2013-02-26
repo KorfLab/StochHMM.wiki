@@ -7,18 +7,18 @@ This model uses Continuous emission functions which are defined at compile time.
 ##Code added at Compile-Time
 
 ```
-//Defined PDF function for emissions. Return log of probability
-double fair(const double& val, const std::vector<double>& param){
-	return log(0.167);
+//Defined PDF function for fair di emissions. Return probability
+double fair(const double& val, const std::vector<double>* param){
+	return 0.167;
 }
 
-//Loaded di function  Return log of probability
-double loaded(const double& val, const std::vector<double>& param){
+//Loaded di function  Return probability
+double loaded(const double& val, const std::vector<double>* param){
 	if (val == 6.0){
-		return log(0.5);
+		return 0.5;
 	}
 	
-	return log(0.1);
+	return 0.1;
 }
 
 ...
