@@ -1,4 +1,4 @@
-Scaling values section allows you define more complex scaling function for scores.
+Scaling Functions section allows you define more complex scaling function for scores.
 
 Section is define in the header section of the model before the STATE definitions.
 
