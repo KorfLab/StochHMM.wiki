@@ -22,7 +22,7 @@ If values fall in between x values used to define the function, the value will b
 ```
 SCALING FUNCTIONS
 ====================================================================================================
-SCALE:	HMMER
+SCALE:	<function name>
 	VALUE:	<value_type	[<List of x Values>]
 	SCALED:	<value_type>	[<List of f(x) Values>]
 	MIN_VALUE:	<value_type	<value>
