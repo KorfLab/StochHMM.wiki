@@ -41,4 +41,4 @@ Therefore:
 
 2. If you need to treat all unknown character as an ambiguous character, define one ambiguous characters.  By design the first ambiguous character will be used for all unknowns. 
 
-[Next: Scaling Values](Scaling-Values)
+[Next: Scaling Functions](Scaling-Functions)
