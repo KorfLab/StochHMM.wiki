@@ -20,7 +20,7 @@ If values fall in between x values used to define the function, the value will b
 
 ##Format
 ```
-SCALING VALUES
+SCALING FUNCTIONS
 ====================================================================================================
 SCALE:	HMMER
 	VALUE:	<value_type	[<List of x Values>]
@@ -35,7 +35,7 @@ SCALE:	HMMER
 This example creates two scaling function for use in the model. HMMER defines a max and min value to be used by the function.  Whereas, SIDD does not.   So values higher or lower than what has been chosen will use linear extrapolation to calculate the scaled score. 
 
 ```
-SCALING VALUES
+SCALING FUNCTIONS
 ====================================================================================================
 SCALE:	HMMER
 	VALUE:	P(X)	[1,2,3,4,5,6]
