@@ -64,9 +64,34 @@ The transition function returns a double and must have the form ```double MyFunc
 
 
 ###Transition TAG
-FUNCTION:  Function Name to Use
-TRACK:
+FUNCTION:  Function Name to use
+TRACK:  Name of Track to use
+SCALE: (optional) Scaling parameter to use to scale the score
+TRACEBACK LABELS:  see valid Traceback Labels below
+COMBINE TAG: see valid Combine tags below
 
+####Traceback Labels:
+
+TO_LABEL / TB->LABEL: Traceback through trellis until the specified State PATH_LABEL is reached
+
+TO_GFF / TB->GFF: Traceback through trellis until the specified State GFF_DESC is reached
+
+TO_STATE / TB->STATE: Traceback through trellis until the specified State NAME is reached
+
+TO_START / TB->START: Traceback through trellis until the start is reached
+
+DIFF_STATE: Traceback through trellis until a different State is reached.
+
+
+####Combine Tags:  Combine sequence according to specified criteria
+
+COMBINE_LABEL:  Combine the sequence where the traceback State's PATH_LABEL is equal to specified value
+
+COMBINE_GFF: Combine the sequence where the traceback State's GFF_DESC is equal to specified value
+
+COMBINE_STATE: Combine the sequence where the traceback State's NAME is equal to specified value
+
+NO_COMBINE:  Don't combine the sequence in any manner.   Will return the sequence corresponding to the traceback.
 
 
 
