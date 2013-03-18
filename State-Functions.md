@@ -113,6 +113,5 @@ TRANSITION:	STANDARD:	P(X)
 ACCEPTOR2: 1	[FUNCTION:	HMMER	TRACK:	SEQ	COMBINE_LABEL:	E	TO_LABEL:	N	SCALE:	0.4	]
 ```
 
-This example would call the function called HMMER after it has a traceback to any State with a ```PATH_LABEL``` of "N".  Then the sequence from track SEQ which corresponded to any States with the ```PATH_LABEL``` "E" would be combined.    The function would be passed the complete SEQ sequence, the current position within the trellis being evaluated, the combined sequence and the total length of the traceback.
-
-The returned value would be applied(added in log space) to the set probability for transition to ACCEPTOR2 state of P(X) = 1; 
+Anytime the ACCEPTOR2 transition was evaluated, it would also traceback to any State with a ```PATH_LABEL``` of "N". Then the sequence from track SEQ which corresponded to any States with the ```PATH_LABEL``` "E" would be combined. The function HMMER would then be called and be passed the complete SEQ sequence, the current position within the trellis being evaluated, the combined sequence and the total length of the traceback.  
+The returned value of the function would be scaled and that value would be applied(added in log space) to the set probability for transition to ACCEPTOR2 state of P(X) = 1; 
