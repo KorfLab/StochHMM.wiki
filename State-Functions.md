@@ -43,7 +43,6 @@ stFunc.assignTransitionFucntion( "MyFunction", &myFunctionName);
 ###Calling within the Model
 Within the model the function will be called at any emission where Emission Tag is placed.
 
-
 ####Example
 ```
 EMISSION:	SEQ: P(X)	[FUNCTION: MyFunction	TRACK: SEQ	SCALE: 0]
@@ -55,5 +54,19 @@ EMISSION:	SEQ: P(X)	[FUNCTION: MyFunction	TRACK: SEQ	SCALE: 0]
 When evaluating this emission, the function "MyFunction" will be called and passed the track labeled "SEQ".   The returned score will be scaled by a value 0 or any be the corresponding SCALING Function that was defined in the model.
 
 Note:  The ```SCALE``` is optional in Emission TAG.  If ```SCALE``` is left out the value will be passed, directly to the model and not scaled by any value, which is equivalent to ```SCALE: 0```
+
+
+##Transition Functions
+A transition function is called anytime the corresponding transition is evaluated. The return value of this function will be applied to the standard transition probability as a natural logarithmic value.  When the transition is evaluated the function can traceback through the trellis and pass the corresponding sequence to the function for evaluation.
+
+###Definition
+The transition function returns a double and must have the form ```double MyFunctionName (const std::string*, const size_t, const std::string*, const size_t)```.   The first string corresponds to the complete sequence.  The first size_t corresponds to the current position within the sequence that is being evaluated.  The second std::string is determined by a traceback and combining paramenters set in the tag.  The second size_t corresponds to the traceback lenght of the traceback.
+
+
+###Transition TAG
+FUNCTION:  Function Name to Use
+TRACK:
+
+
 
 
