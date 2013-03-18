@@ -21,22 +21,26 @@ States within a region can be weighted up or down based on the state's name, lab
 To weight a state(s) in the given position(s):
 
 ```
-[EXDEF:	WEIGHTED	START: <start_position>	END: <end_position>	<CLASSIFIER_TYPE>:	<classifier>	VALUE:	<value>	VALUE_TYPE:	<value_type>
+[EXDEF:	WEIGHTED	START: <start_position>	END: <end_position>	<CLASSIFIER_TYPE>:	<classifier>
+VALUE:	<value>	VALUE_TYPE:	<value_type>
 ```
 
 Weighting by **State Name**
 ```
-[EXDEF: WEIGHTED	START: <start position>	END: <end position>	STATE_NAME: <state_name>	VALUE:	<value>	VALUE_TYPE:	<value type>
+[EXDEF: WEIGHTED	START: <start position>	END: <end position>	STATE_NAME: <state_name>	
+VALUE:	<value>	VALUE_TYPE:	<value type>
 ```
 
 Weighting by **State Label**
 ```
-[EXDEF: WEIGHTED	START: <start position>	END: <end position>	STATE_LABEL: <state_label>	VALUE:	<value>	VALUE_TYPE:	<value type>
+[EXDEF: WEIGHTED	START: <start position>	END: <end position>	STATE_LABEL: <state_label>
+VALUE:	<value>	VALUE_TYPE:	<value type>
 ```
 
 Weighting by **State GFF Label**
 ```
-[EXDEF: WEIGHTED	START: <start position>	END: <end position>	STATE_GFF: <state_GFF>	VALUE:	<value>	VALUE_TYPE:	<value type>
+[EXDEF: WEIGHTED	START: <start position>	END: <end position>	STATE_GFF: <state_GFF>
+VALUE:	<value>	VALUE_TYPE:	<value type>
 ```
 
 ##Example
