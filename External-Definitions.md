@@ -82,7 +82,7 @@ State names must match state names defined in the model.   The number of states 
 
 ###Format
 ```
-[EXDEF:	EXPLICIT	START:	<start position>	END:	<end position>	TRACE: <PATH OF STATE NAMES>	]
+[EXDEF:	ABSOLUTE	START:	<start position>	END:	<end position>	TRACE: <PATH OF STATE NAMES>	]
 ```
 
 
