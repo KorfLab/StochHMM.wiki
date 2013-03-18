@@ -67,6 +67,50 @@ $ ./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -viterbi -gff
 ```
 ***
 
+#Example Calculating Posterior Probability
+
+###Command
+```
+./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -posterior
+```
+
+###Output
+```
+Posterior Probabilities Table
+Model:	CASINO DICE MODEL
+Sequence:	>Dice
+Probability of Sequence from Forward: Natural Log'd	-516.545
+Probability of Sequence from Backward:Natural Log'd	-516.545
+Position	FAIR	LOADED
+1	0.81184	0.18816
+2	0.849421	0.150579
+3	0.860841	0.139159
+4	0.85016	0.14984
+5	0.81358	0.18642
+6	0.738095	0.261905
+7	0.748312	0.251688
+8	0.725866	0.274134
+9	0.662776	0.337224
+10	0.68518	0.31482
+11	0.670831	0.329169
+12	0.614627	0.385373
+13	0.643782	0.356218
+14	0.793853	0.206147
+15	0.877151	0.122849
+16	0.923291	0.0767085
+17	0.948679	0.051321
+18	0.96234	0.0376598
+19	0.969132	0.0308685
+20	0.971468	0.0285323
+21	0.970179	0.0298205
+22	0.964809	0.0351913
+23	0.953446	0.0465541
+24	0.932051	0.0679488
+25	0.893018	0.106982
+26	0.915672	0.0843277
+...
+```
+
 #Example Posterior Decoding
 
 ##Example 1 Posterior Traceback with Path Output
