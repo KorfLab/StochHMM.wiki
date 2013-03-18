@@ -8,16 +8,16 @@ The function passed to assigned in a StateFunc class object and passed to the mo
 ```
 StateFunc stFunc;
 
-#Assigning a transition function
+//Assigning a transition function
 stFunc.assignTransitionFunction( const char* <Name of Function>, <pointer to transition function>);
 
-#Assigning a emission function
+//Assigning a emission function
 stFunc.assignTransitionFunction( const char* <Name of Function>, <pointer to emission function>);
 
-#Assigning a univariate probability density function
+//Assigning a univariate probability density function
 stFunc.assignPDFFunction( const char* <Name of Function>, <pointer to probability density function>);
 
-#Assigning a multivariate probability density function
+//Assigning a multivariate probability density function
 stFunc.assignMultivariatePdfFunction( const char* <Name of Function>, <pointer to multivariate probability density function>);
 
 ```
