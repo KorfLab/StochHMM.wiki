@@ -11,7 +11,7 @@ Perform viterbi decoding on Dice.fa using model Dice.hmm.  Output defaults to pa
 
 ###Command
 ```
-$ ./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi
+$ ./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -viterbi
 ```
 
 ###Output
@@ -31,7 +31,7 @@ Perform viterbi decoding on Dice.fa using model Dice.hmm.  Output the traceback 
 
 ###Command
 ```
-$ ./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi -label
+$ ./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -viterbi -label
 ```
 
 ###Output
@@ -51,7 +51,7 @@ L F F F F F F F F F F F
 
 ###Command
 ```
-$ ./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi -gff
+$ ./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -viterbi -gff
 ```
 ###Output
 ```
@@ -73,7 +73,7 @@ $ ./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi -gff
 
 ###Command
 ```
-./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -posterior -path
+./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -posterior -path
 ```
  
 ###Output
@@ -91,7 +91,7 @@ $ ./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi -gff
 
 ###Command
 ```
-./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -posterior -label
+./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -posterior -label
 ```
  
 ###Output
@@ -110,7 +110,7 @@ L F F F F F F F F F F F
 
 ###Command
 ```
-./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -posterior -gff
+./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -posterior -gff
 ```
  
 ###Output
@@ -139,7 +139,7 @@ L F F F F F F F F F F F
 
 ###Command
 ```
-./stochHMM -model ../examples/Dice.hmm -seq ../examples/Dice.fa -stochastic posterior -rep 3 -gff
+./stochHMM -model ./examples/Dice.hmm -seq ./examples/Dice.fa -stochastic posterior -rep 3 -gff
 ```
 
 Tracebacks are performed three times and each traceback is stored.  The number of times each unique traceback is kept track of and returned. 
