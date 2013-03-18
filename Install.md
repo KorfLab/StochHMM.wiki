@@ -23,6 +23,9 @@ $ make
 ```
 This uses the makefile to compile StochHMM binary and static library.  
 
-The StochHMM executable will be compiled in the projects root directory.   The library libstochhmm.a will be located in the src/ directory.
+The StochHMM executable will be compiled in the projects root directory. On Linux and Mac OS X systems, the executable will be ```stochhmm```.  On Windows systems, the executable will be ```stochhmm.exe```.  The library libstochhmm.a will be located in the src/ directory.
+
+StochHMM has been compiled and tested on Ubuntu 12.04, Mac OS X, and Windows 
+
 
 [Next: Running StochHMM](Running-StochHMM)
