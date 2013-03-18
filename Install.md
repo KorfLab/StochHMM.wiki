@@ -17,14 +17,14 @@ $ git clone https://lottpaul@code.google.com/p/stochhmm/
 ```
 
 ##2. Compiling StochHMM
-
+StochHMM uses the GNU automake tools to generate the make file
 ```
 $ cd StochHMM
+$ ./configure
 $ make
 ```
-
 This uses the makefile to compile StochHMM binary and static library.  
 
-*The StochHMM make file uses g++ to compile the executable and library.  If you are using something other than g++, change line 159 of the makefile to the appropriate compiler.*
+The StochHMM executable will be compiled in the projects root directory.   The library libstochhmm.a will be located in the src/ directory.
 
 [Next: Running StochHMM](Running-StochHMM)
