@@ -70,7 +70,7 @@ SCALE: (optional) Scaling parameter to use to scale the score
 TRACEBACK LABELS:  see valid Traceback Labels below
 COMBINE TAG: see valid Combine tags below
 
-####Traceback Labels:
+####Traceback Labels:  (Alternate label separated by "/")
 
 TO_LABEL / TB->LABEL: Traceback through trellis until the specified State PATH_LABEL is reached
 
