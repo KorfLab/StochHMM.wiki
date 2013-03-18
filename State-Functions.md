@@ -12,10 +12,10 @@ StateFunc stFunc;
 stFunc.assignTransitionFunction( const char* <Name of Function>, <pointer to transition function>);
 
 #Assigning a emission function
-stFunc.assignTransitionFucntion( const char* <Name of Function>, <pointer to emission function>);
+stFunc.assignTransitionFunction( const char* <Name of Function>, <pointer to emission function>);
 
 #Assigning a univariate probability density function
-stFunc.assignPDFFucntion( const char* <Name of Function>, <pointer to probability density function>);
+stFunc.assignPDFFunction( const char* <Name of Function>, <pointer to probability density function>);
 
 #Assigning a multivariate probability density function
 stFunc.assignMultivariatePdfFunction( const char* <Name of Function>, <pointer to multivariate probability density function>);
@@ -36,8 +36,8 @@ Any function of the form ```double myFunctionName (const std::string*, const siz
 ```
 StateFunc stFunc;
 
-#Assigning a emission function
-stFunc.assignTransitionFucntion( "MyFunction", &myFunctionName);
+//Assigning a emission function
+stFunc.assignEmissionFunction( "MyFunction", &myFunctionName);
 ```
 
 ###Calling within the Model
@@ -93,5 +93,26 @@ COMBINE_STATE: Combine the sequence where the traceback State's NAME is equal to
 
 NO_COMBINE:  Don't combine the sequence in any manner.   Will return the sequence corresponding to the traceback.
 
+###Assigning Function to StateFunc object
+
+```
+StateFunc stFunc;
+
+//Assigning a transition function
+stFunc.assignTransitionFunction( "MyFunction", &myFunctionName);
+```
 
 
+###Calling within the Model
+Within the model the function will be called at any transition where Transition Tag is placed.  Tags are surrounded by square brackets [...]
+
+####Example
+
+```
+TRANSITION:	STANDARD:	P(X)
+ACCEPTOR2: 1	[FUNCTION:	HMMER	TRACK:	SEQ	COMBINE_LABEL:	E	TO_LABEL:	N	SCALE:	0.4	]
+```
+
+This example would call the function called HMMER after it has a traceback to any State with a ```PATH_LABEL``` of "N".  Then the sequence from track SEQ which corresponded to any States with the ```PATH_LABEL``` "E" would be combined.    The function would be passed the complete SEQ sequence, the current position within the trellis being evaluated, the combined sequence and the total length of the traceback.
+
+The returned value would be applied(added in log space) to the set probability for transition to ACCEPTOR2 state of P(X) = 1; 
