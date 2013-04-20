@@ -26,7 +26,7 @@ StochHMM allows the integration of a priori or related supporting data in multip
 
 2. Linking the HMM framework to user-defined functions or existing applications. Such linking provides the ability to integrate results from existing function, databases and/or applications into either the emissions or transitions of the states. This allows researchers to incorporate, for example, a Pfam or BLAST database query into the HMM to improve the prediction.
 
-3.Weighting or explicit definition of state path. This allows researchers to restrict or weight predictions within regions of the sequence by what is already known. 
+3. Weighting or explicit definition of state path. This allows researchers to restrict or weight predictions within regions of the sequence by what is already known. 
 
 
 
