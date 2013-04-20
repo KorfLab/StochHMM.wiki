@@ -24,4 +24,6 @@
 	3. [Models Files](wiki/Multiple-Model-File)
 7. [Examples Model and Sequences](wiki/Example-Models-and-Sequences)
 8. [C++ Library](wiki/C---Library)
+	1. [Example Code]
+
 9. [Additional Resources](wiki/Additional-Resources)
