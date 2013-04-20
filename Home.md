@@ -23,7 +23,7 @@
 		1. [External Definitions](wiki/External-Definitions)
 	3. [Models Files](wiki/Multiple-Model-File)
 7. [Examples Model and Sequences](wiki/Example-Models-and-Sequences)
-	1.[Simple CpG](wiki/CpG)
+	1. [Simple CpG](wiki/CpG)
 8. [C++ Library](wiki/C---Library)
 	1. [Example Code]
 
