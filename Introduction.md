@@ -67,3 +67,16 @@ Currently, we are optimizing StochHMM to improve speed and memory usage. We are 
 We are providing StochHMM as a free standalone application and C++ library to give researchers the ability to rapidly develop HMMs.
 
 StochHMM is provided as source code and compiles on GNU/CLANG compilers under Windows, Mac OS X, and Linux. We are providing StochHMM under the MIT open source license to increase accessibility and to give researchers the ability to use it in derivative works without restrictions.
+
+**References**
+
+***
+
+1.	Schliep, A., Georgi, B., Rungsarityotin, W., Costa, I. G. & Schonhuth, A. The general hidden markov model library: Analyzing systems with unobservable states. Proceedings of the Heinz-Billing-Price 121–136 (2004).
+2.	Sand, A., Pedersen, C., Mailund, T. & Brask, A. HMMlib: A C++ Library for General Hidden Markov Models Exploiting Modern CPUs. CORD Conference Proceedings 126–134 (2010).doi:10.1109/PDMC-HiBi.2010.24
+3.	Lunter, G. HMMoC--a compiler for hidden Markov models. BIOINFORMATICS 23, 2485–2487 (2007).
+4.Himmelman, L. R - HMM package.  (2010) Available from http://cran.r-project.org/web/packages/HMM/HMM.pdf
+5.Murphy, K. Hidden Markov Model (HMM) Toolbox for Matlab. (2004) Available from http://www.cs.ubc.ca/~murphyk/Software/HMM/hmm.html
+6.	Ginno, P. A., Lott, P. L., Christensen, H. C., Korf, I. & Chédin, F. R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters. Mol. Cell 45, 814–825 (2012).
+7.	Schroeder, D. I., Lott, P., Korf, I. & LaSalle, J. M. Large-scale methylation domains mark a functional subset of neuronally expressed genes. Genome Res 21, 1583–1591 (2011).
+8.Schroeder, D. I., Lott, P., Yu, K., Hong, D., Crary, F., Ashwood, P., Walker, C., Korf, I., LaSalle, J. The Full-term Human Placenta Methylome. Unpublished manuscript. (2012)
