@@ -79,4 +79,4 @@ StochHMM is provided as source code and compiles on GNU/CLANG compilers under Wi
 5. Murphy, K. Hidden Markov Model (HMM) Toolbox for Matlab. (2004) Available from http://www.cs.ubc.ca/~murphyk/Software/HMM/hmm.html
 6. Ginno, P. A., Lott, P. L., Christensen, H. C., Korf, I. & Chédin, F. R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters. Mol. Cell 45, 814–825 (2012).
 7. Schroeder, D. I., Lott, P., Korf, I. & LaSalle, J. M. Large-scale methylation domains mark a functional subset of neuronally expressed genes. Genome Res 21, 1583–1591 (2011).
-8. Schroeder, D. I., Lott, P., Yu, K., Hong, D., Crary, F., Ashwood, P., Walker, C., Korf, I., LaSalle, J. The Full-term Human Placenta Methylome. Unpublished manuscript. (2012)
+8. Schroeder DI, Blair JD, Lott P, Yu HO, Hong D, Crary F, Ashwood P, Walker C, Korf I, Robinson WP, Lasalle JM. The human placenta methylome. Proc Natl Acad Sci 15, 6037-42 (2013).
