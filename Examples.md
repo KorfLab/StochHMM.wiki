@@ -1,5 +1,4 @@
 #Running StochHMM
-Examples describe running StochHMM from within the bin/ folder.
 
 ***
 
