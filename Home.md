@@ -26,7 +26,7 @@
 	1. [Simple CpG](wiki/CpG)
 	2. [CpG with Ambiguous](wiki/Cpg_ambiguous)
 	3. [Simple Dice](wiki/Dice)
-	4. [Dice with PDF](wiki/Dice-Continuous)
+	4. [Dice with user-defined PDF](wiki/Dice-Continuous)
 8. [C++ Library](wiki/C---Library)
 	1. [Example Code]
 
