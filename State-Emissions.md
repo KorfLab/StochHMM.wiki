@@ -277,6 +277,21 @@ EMISSION:	SEQ,USER:	COUNTS
 @T	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
 ```
 
+##Multivariate Continuous PDF Emission
+Multivariate Continuous PDF functions are defined similar to Univariate Continuous PDF emissions. Currently, there are no multivariate PDF functions loaded by default into StochHMM.   In order to use Multivariate Continuous PDF, the function need to be created at compile-time and the function needs to be added to the StateFuncs index, which is then passed to HMM import function.  (See StateFuncs section)
+
+
+###Format
+```
+EMISSION:	<TRACK_NAMES (COMMA-SEPARATED>: MULTI_CONTINUOUS
+	PDF: <PDF_FUNCTION_NAME>	PARAMETERS: <PARAMETERS (COMMA-SEPARATED)>
+```
+
+####Example
+```
+EMISSION:	TRACK1,TRACK2: MULTI_CONTINUOUS
+	PDF: NORMAL	PARAMETERS: 1,2,0.1,0.2,0.1,0.2
+```
 
 #Emission State Function
 An Emission State Function is simply an additional function that can be linked with an emission.  When ever the emission is checked or calculated the fucntion will be called and return a value.
