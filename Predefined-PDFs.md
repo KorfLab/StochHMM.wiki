@@ -71,6 +71,13 @@
 |generalized_pareto_pdf (double x, double mu, double sigma, double xi)|GENERALIZED_PARETO|3|
 
 
+##Multivariate Continuous Distributions
+
+|Functions|Emission Function Name|Parameters|
+| ------- | ----------- | -------- |
+|dirichlet_pdf (const std::vector<double>& x,const std::vector<double>&alpha)|DIRICHLET|--|
+|multivariate_ewens_pdf(const std::vector<double>& x, const double theta)|EWENS|--|
+
 
 #List of Probability Distribution Function (PDF.h and PDF.cpp)
 
@@ -147,8 +154,8 @@ double 	StochHMM::generalized_pareto_pdf (double x, double mu, double sigma, dou
 
 ###Multivariate Distributions
 ```
-double 	StochHMM::dirichlet_pdf (std::vector< double > &x, std::vector< double > &alpha)
-double 	StochHMM::multivariate_ewens_pdf (std::vector< double > &x, double theta)
+double 	StochHMM::dirichlet_pdf (const std::vector< double > &x, const std::vector< double > &alpha)
+double 	StochHMM::multivariate_ewens_pdf (const std::vector< double > &x, double theta)
 ```
 
 ##Overloaded Functions for use with StochHMM::StateFuncs
