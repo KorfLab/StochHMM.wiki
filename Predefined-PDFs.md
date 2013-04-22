@@ -226,3 +226,9 @@ double 	StochHMM::gumbel_type_one_pdf (const double x, const std::vector< double
 double 	StochHMM::generalized_extreme_value_pdf (const double x, const std::vector< double > *param)
 double 	StochHMM::generalized_pareto_pdf (const double x, const std::vector< double > *param)
 ```
+
+###Multivariate Continuous Distributions
+```
+double dirichlet_multi_pdf(const std::vector<double>* x, const std::vector<double>* param)
+double ewens_multi_pdf(const std::vector<double>* x, const std::vector<double>* param)
+```
