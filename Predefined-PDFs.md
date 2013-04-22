@@ -76,7 +76,7 @@
 |Functions|Emission Function Name|Parameters|
 | ------- | ----------- | -------- |
 |dirichlet_pdf (const std::vector<double>& x,const std::vector<double>&alpha)|DIRICHLET|--|
-|multivariate_ewens_pdf(const std::vector<double>& x, const double theta)|EWENS|--|
+|multivariate_ewens_pdf(const std::vector<double>& x, const double theta)|EWENS|1|
 
 
 #List of Probability Distribution Function (PDF.h and PDF.cpp)
