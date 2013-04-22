@@ -75,7 +75,7 @@
 
 |Functions|Emission Function Name|Parameters|
 | ------- | ----------- | -------- |
-|dirichlet_pdf (const std::vector<double>& x,const std::vector<double>&alpha)|DIRICHLET|--|
+|dirichlet_pdf (const std::vector<double>& x,const std::vector<double>&alpha)|DIRICHLET|Same as # of variables|
 |multivariate_ewens_pdf(const std::vector<double>& x, const double theta)|EWENS|1|
 
 
