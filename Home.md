@@ -19,7 +19,7 @@
 			1. [Transitions](wiki/State-Transitions)
 			2. [Emissions](wiki/State-Emissions)
 			3. [Additional User-defined State Functions](wiki/State-Functions)
-				1. [Pre-defined Univariate and Multivariate PDF Functions]()
+				1. [Pre-defined Univariate and Multivariate PDF Functions](wiki/Predefined-PDFs)
 	2. [Sequence Files](wiki/Sequence-Files)
 		1. [External Definitions](wiki/External-Definitions)
 	3. [Models Files](wiki/Multiple-Model-File)
