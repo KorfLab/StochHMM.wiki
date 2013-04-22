@@ -3,7 +3,7 @@
 ##Track Symbol Definitions (Required)
 StochHMM digitizes the character or word to an integer value.  Track symbol definitions requires a name and symbols(characters or strings) used by the track. A track can have up to 255 discrete symbols, all symbols must be explicitly defined.  Characters or Strings of a track are not limited to 1 character, but can be any size and variable size.  As in the USER track below.
 
-**Note**:  StochHMM considers uppercase and lowercase to be unique.   If you define uppercase and then use lowercase sequence, your lowercase will be either not accepted as valid alphabet or be assigned as the default ambiguous character.
+##Note##:  StochHMM considers uppercase and lowercase to be unique.   If you define uppercase and then use lowercase sequence, your lowercase will be either not accepted as valid alphabet or be assigned as the default ambiguous character.
 
 **If variable size words are used, please see [Sequence Files](Sequence-Files) for formatting requirements***
 
