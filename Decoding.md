@@ -3,6 +3,10 @@ StochHMM implements 3 traditional way of decoding (Viterbi, N-Best Viterbi, Post
 ##Viterbi
 Viterbi decoding produces the most probable path of states through the complete sequence (Overall Best path).
 
+```
+trell.viterbi();
+```
+
 ##N-Best Viterbi
 N-best Viterbi allows the user to get the nth best path.  However, it is very memory intensive, because you have to store (n) viterbi scores and the traceback for the score for each state. 
 
