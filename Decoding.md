@@ -4,8 +4,35 @@ StochHMM implements 3 traditional way of decoding (Viterbi, N-Best Viterbi, Post
 Viterbi decoding produces the most probable path of states through the complete sequence (Overall Best path).
 
 ```
+#import Model
+StateFuncs default_functions;  //Create a StateFuncs with default functions 
 
+//Create model
+model hmm;
+
+//Import model
+hmm.import(filename,&default_functions);
+
+//Create trellis and initialize with model and sequence
+trellis trell(hmm,seqs);
+
+//Perform viterbi
 trell.viterbi();
+
+//Create traceback path
+traceback_path path(hmm)
+
+//Get traceback
+trell.traceback(path);
+
+//Output traceback as State index
+path.print_path();
+
+//Output traceback as State label
+path.print_label();
+
+//Output traceback as GFF
+path.print_gff();
 ```
 
 ##N-Best Viterbi
@@ -26,4 +53,3 @@ Where the Viterbi is the best overall, the posterior is the best at each positio
 
 
 ##Stochastic Posterior
-
