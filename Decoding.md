@@ -4,7 +4,7 @@ StochHMM implements 3 traditional way of decoding (Viterbi, N-Best Viterbi, Post
 Viterbi decoding produces the most probable path of states through the complete sequence (Overall Best path).
 
 ```
-//Import Model
+//-------- Import Model ----------//
 StateFuncs default_functions;  //Create a StateFuncs with default functions 
 
 //Create model
@@ -13,8 +13,17 @@ model hmm;
 //Import model
 hmm.import(filename,&default_functions);
 
+
+//------- Import Sequence --------//
+//seqTracks handles importing all the sequences for a model
+seqTracks jobs;
+jobs.loadSeqs(hmm,seq_filename,FASTA);
+seqJob *job=jobs.getJob();
+
+
+//------- Decoding -------//
 //Create trellis and initialize with model and sequence
-trellis trell(hmm,seqs);
+trellis trell(hmm,job->getSeqs());
 
 //Perform viterbi
 trell.viterbi();
