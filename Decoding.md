@@ -4,7 +4,7 @@ StochHMM implements 3 traditional way of decoding (Viterbi, N-Best Viterbi, Post
 Viterbi decoding produces the most probable path of states through the complete sequence (Overall Best path).
 
 ```
-#import Model
+//Import Model
 StateFuncs default_functions;  //Create a StateFuncs with default functions 
 
 //Create model
