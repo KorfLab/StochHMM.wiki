@@ -55,7 +55,7 @@ TRANSITION:	STANDARD:		P(X)
  
  
 ##LEXICAL
-Lexical transition use the sequence to determine the likelihood of transitioning from one state to the next.   So, like the emissions, we must provide sequence counts or frequencies P(X) or ln(P(X)).   Because they are sequence dependent, we’ll have a table corresponding to a sequence track and track alphabet.
+Lexical transition use the sequence to determine the likelihood of transitioning from one state to the next.   So, like the emissions, we must provide sequence counts, frequencies P(X), or ln(P(X)) for emitted observations.   Because they are sequence dependent, we’ll have a table corresponding to a sequence track and track alphabet.
 
 ###FORMAT
 ```
@@ -65,6 +65,7 @@ TRANSITION:	LEXICAL:	VALUE_TYPE
 SEQUENCE_P(X)_TABLE
 ```
 
+Rows and columns are defined the same as in the emissions.  If we have an alphabet for SEQ of "A,C,G,T" then Column 1 corresponds to "A", Column 2="C", Column 3="G", and Column 4="T".   Row 1 corresponds to "given A", Row 2= "given C", Row 3="given G", Row 4="given T".
 
 ###EXAMPLE
 ```
@@ -76,6 +77,10 @@ TRANSITION:	LEXICAL:		P(X)
 0.997821	0.997921	0.997690	0.997879
 0.997816	0.997893	0.997766	0.996080
 ```
+
+This example defines the transition to a state called "INTER" as 1st-order dependence upon the sequence.
+If the next state is emitting an A and the current state is emitting a T, then the transition probability P(A|T) = 0.997816.
+
 
 OR 
 
@@ -93,8 +98,6 @@ TRANSITION:	LEXICAL:		P(X)
 The transition is lexical with values provided as probabilities.   The transition is to the INTER state and we’ll use the SEQ track to define the transition probability.   The order of dependence is first order, meaning we’ll look at the probability P(X | Y).
 
 If our sequence was ACGT and we are currently at C position in our sequence, we’d compute P(C | A) = 0.998046
-
-
 
 
 ##Ambiguous Characters
