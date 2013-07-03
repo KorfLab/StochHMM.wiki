@@ -131,8 +131,10 @@ This defines a Transition to the state INTER using the SEQ track.   The transiti
 
 
 
-##DURATION Transition
+##DURATION Transition (Preliminary)
 Duration transitions are dependent upon how long has been spent in the state.  The initial length will be calculated by tracing back until a given condition. That length will be used to calculate the transition probability.
+
+The duration transition code is still very preliminary.   The forward/backward algorithm have not yet been implemented for duration transitions.
 
 ###Traceback Options 
 DIFF_STATE: Traceback until a different state is encountered
@@ -162,7 +164,7 @@ TRANSITION:	DURATION:	P(X)
 		100	0.01
 		101	0
 ```
-When initially encoutered, the transition to ENTER will traceback until the label of states is different than the current state.  The length will then be used to calculate the transition probability.
+When initially encountered, the transition to ENTER will traceback until the label of states is different than the current state.  The length will then be used to calculate the transition probability.
 
 This definition would define the transition to the ENTER state.  Anything less than 4 would be considered probability 1.0. And anything more than 100 would have a probability of zero. 
 
