@@ -1,6 +1,25 @@
 ##Define User-defined Functions
 ```
-StateFuncs default_functions;  //Create a StateFuncs with default functions 
+StateFuncs functions;  //Create a StateFuncs with default functions
+
+//Defined PDF function for fair di emissions. Return probability
+double fair(const double& val, const std::vector<double>* param){
+	return 0.167;
+}
+
+//Loaded di function  Return probability
+double loaded(const double& val, const std::vector<double>* param){
+	if (val == 6.0){
+		return 0.5;
+	}
+	
+	return 0.1;
+}
+
+
+//Define State PDF Functions names- Correspond with those found in the model
+functions.assignPDFFunction("FAIR", *fair);
+functions.assignPDFFunction("LOADED", *loaded);
 ```
 
 ##Import Model
