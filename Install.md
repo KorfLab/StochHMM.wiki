@@ -1,4 +1,6 @@
-Currently, StochHMM source code is available by cloning the git repository.   StochHMM is located at Github and Google Code.   The git repositories are updated in tandem.  StochHMM source code is also available in a Tar-gzipped archive. 
+Currently, StochHMM source code is available by cloning the git repository (Github or Google Code).   The git repositories are updated in tandem.  
+
+StochHMM source code is also available as a tar-gzipped archive. 
 
 
 #Getting StochHMM
