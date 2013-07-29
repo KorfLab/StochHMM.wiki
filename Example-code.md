@@ -134,10 +134,12 @@ hmm.import(filename);
 seqTracks jobs;
 jobs.loadSeqs(hmm,seq_filename,FASTA);
 
+//For single sequence
 seqJob *job=jobs.getJob();
 sequences* temp = job->getSeqs()
 
-//For multiple sequences
+//For multiple sequences in fasta file
+seqJob *job=jobs.getJob();
 while (job!=NULL){
 
 	//Perform decoding Here
@@ -178,6 +180,8 @@ trell.posterior();
 traceback_path path(hmm);
 trell.traceback_posterior(path);
 
+//Get posterior table to process scores
+trell.getPosteriorTable();
 ```
 
 ####Nth-best Viterbi
@@ -201,11 +205,20 @@ trell.stochastic_traceback(paths, repetitions);
 
 ```
 
+####Stochastic Forward
+```
+//Perform stochastic forward
+trell.stochastic_forward();
+multiTraceback paths;
+trell.stochastic_traceback(paths, repetitions);
+
+```
+
 ***
 
 ## 5. Outputting Results
+###Printing traceback_path class
 ```
-
 //Output traceback as State index
 path.print_path();
 
