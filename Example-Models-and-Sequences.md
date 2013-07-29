@@ -1,4 +1,4 @@
-##Dice Model
+##Dice Model (Dishonest Casino Model)
 ```
 #STOCHHMM MODEL FILE
 MODEL INFORMATION
@@ -54,8 +54,8 @@ EMISSION:	DICE: P(X)
 
 <MODEL INFORMATION>
 ======================================================
-MODEL_NAME:	CASINO DICE MODEL
-MODEL_DESCRIPTION:	Taken from CH3 Durbin/Eddy
+MODEL_NAME:	GC Model
+MODEL_DESCRIPTION:	Taken from Problem 3.16 
 MODEL_CREATION_DATE:	August 28,2009
 
 
