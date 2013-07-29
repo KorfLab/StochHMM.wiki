@@ -106,9 +106,9 @@ EMISSION:	TRACK1: P(X)
 ##SkewR model for R-loop
 This model was created in collaboration with Paul Ginno to predict R-loop regions with in the Human genome.   This is the most stringent model(1M).
 
-Ginno,P.A. et al. (2012) R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters. Mol. Cell, 45, 814–825." 
+[Ginno,P.A. et al. (2012) R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters. Mol. Cell, 45, 814–825."] (http://www.sciencedirect.com/science/article/pii/S1097276512000834)
 
-Ginno,P.A. et al. (2013) GC skew at the 5‘ and 3’ ends of human genes links R-loop formation to epigenetic regulation and transcription termination. Genome Res.
+[Ginno,P.A. et al. (2013) GC skew at the 5‘ and 3’ ends of human genes links R-loop formation to epigenetic regulation and transcription termination. Genome Res.](http://www.ncbi.nlm.nih.gov/pubmed/23868195)
 
 ```
 #STOCHHMM MODEL FILE
