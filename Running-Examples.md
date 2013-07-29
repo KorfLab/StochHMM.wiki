@@ -1,5 +1,4 @@
-
-Scores are reported as natural log values.
+Scores are reported as natural log values. (Posterior and Stochastic scores not reported)
 ***
 
 
