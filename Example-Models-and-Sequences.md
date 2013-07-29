@@ -1,5 +1,5 @@
 ##Dice Model (Dishonest Casino Model)
-Dice model from pg 65 of R Durbin, S.Eddy, A. Krogh, and G. Mitchison.,"Biological Sequence Analysis: Probabilistic models of proteins and nucleic acids."  Cambridge Press, UK (1998)
+Dice model from Pg. 65 of R Durbin, S.Eddy, A. Krogh, and G. Mitchison.,"Biological Sequence Analysis: Probabilistic models of proteins and nucleic acids."  Cambridge Press, UK (1998)
 ```
 #STOCHHMM MODEL FILE
 MODEL INFORMATION
