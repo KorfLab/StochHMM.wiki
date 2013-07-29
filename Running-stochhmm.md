@@ -8,7 +8,9 @@ sub-optimal predictions.
 To run the StochHMM command-line application you'll need a model file and a sequence.
 
 On command-line type:
-stochhmm -model <model file> -seq <sequence file> ...
+```
+stochhmm -model <model file> -seq <sequence file> [options]
+```
 
 ##Command-line options:
 
