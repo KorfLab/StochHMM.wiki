@@ -6,7 +6,7 @@ StochHMM source code is also available as a tar-gzipped archive.
 #Getting StochHMM
 
 ## Downloading from Google Code
-####[Download StochHMM](https://stochhmm.googlecode.com/files/StochHMM_v034.tar.gz)
+####[Download StochHMM Archive v0.34](https://stochhmm.googlecode.com/files/StochHMM_v034.tar.gz)
 
 After downloading follow the compiling instructions
 
