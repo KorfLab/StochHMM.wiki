@@ -46,6 +46,7 @@ To run the StochHMM command-line application you'll need a model file and a sequ
 -hits			prints hit table for multiple tracebacks for all states at each position
 ```
 
+##Example Models
 A couple example model files have been provided.
 ```
 3_16_Eddy.hmm - GC rich model from Problem 3.16 of 
@@ -60,6 +61,7 @@ GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human gen
 	"Ginno,P.A. et al. (2012) R-loop formation is a distinctive characteristic of unmethylated human
 	 CpG island promoters. Mol. Cell, 45, 814–825."
 ```
+[->Goto Models](Example-Models-and-Sequences)
 
 ##Dice Model Examples
 Each example provides the command used and the output from StochHMM
