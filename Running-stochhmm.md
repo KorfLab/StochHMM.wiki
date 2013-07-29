@@ -43,6 +43,7 @@ To run the StochHMM command-line application you'll need a model file and a sequ
 -gff			prints path in GFF format
 -path			prints state path according to state number
 -label			prints state path as labels
+-hits			prints hit table for multiple tracebacks for all states at each position
 ```
 
 A couple example model files have been provided.
@@ -62,6 +63,8 @@ GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human gen
 
 ```
 $ stochhmm -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi -label
+
+```
 $ stochhmm -model ../examples/3_16Eddy.hmm -seq ../example/3_16Eddy.fa -viterbi -gff
 $ stochhmm -model ../examples/3_16Eddy.hmm -seq ../example/3_17Eddy.fa -posterior
 $ stochhmm -model ../examples/Dice.hmm -seq ../examples/Dice.fa -stochastic viterbi -rep 10 -label
