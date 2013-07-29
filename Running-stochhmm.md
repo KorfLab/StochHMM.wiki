@@ -194,6 +194,21 @@ Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	289	300	.	+	.
 ...(output truncated)
 ```
 
+####Print Hits table for Stochastic Viterbi sampling
+```
+$ stochhmm -model ../examples/Dice.hmm -seq ../examples/Dice.fa -stochastic viterbi -rep 10 -hits
+Position	FAIR	LOADED
+1	10	0
+2	10	0
+3	10	0
+4	10	0
+5	10	0
+6	8	2
+7	6	4
+... (truncated output)
+```
+
+
 ```
 $ stochhmm -model ../examples/3_16Eddy.hmm -seq ../example/3_16Eddy.fa -viterbi -gff
 $ stochhmm -model ../examples/3_16Eddy.hmm -seq ../example/3_17Eddy.fa -posterior
