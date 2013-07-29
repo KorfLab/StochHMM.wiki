@@ -68,4 +68,4 @@ GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human gen
 ```
 [->Goto Models](Example-Models-and-Sequences)
 
-[Next: Running Examples](Examples)
+[Next: Running Examples](Running_Examples)
