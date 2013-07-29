@@ -63,18 +63,9 @@ GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human gen
 
 ```
 $ stochhmm -model ../examples/Dice.hmm -seq ../examples/Dice.fa -viterbi -label
-#Score: -539.062
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	1	48	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	49	66	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	67	78	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	79	112	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	113	179	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	180	192	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	193	270	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	271	289	.	+	.
-Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	290	300	.	+	.
+>>Eddy Dice TRACK_NAME:TRACK1	Score: -539.062
+F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F L L L L L L L L L L L L L L L L L L F F F F F F F F F F F F L L L L L L L L L L L L L L L L L L L L L L L L L L L L L L L L L L F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F L L L L L L L L L L L L L F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F F L L L L L L L L L L L L L L L L L L L F F F F F F F F F F F
 ```
-
 ```
 $ stochhmm -model ../examples/3_16Eddy.hmm -seq ../example/3_16Eddy.fa -viterbi -gff
 $ stochhmm -model ../examples/3_16Eddy.hmm -seq ../example/3_17Eddy.fa -posterior
