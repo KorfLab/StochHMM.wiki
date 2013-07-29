@@ -61,7 +61,7 @@ GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human gen
 	 CpG island promoters. Mol. Cell, 45, 814–825."
 ```
 
-###Dice Model Examples
+##Dice Model Examples
 Each example provides the command used and the output from StochHMM
 
 ####Print PATH_LABEL using Viterbi algorithm
