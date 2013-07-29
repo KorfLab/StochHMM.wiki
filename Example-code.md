@@ -146,6 +146,8 @@ while (job!=NULL){
 }
 ```
 
+***
+
 ##4. Decoding
 ###Initialize Trellis
 ```
@@ -171,6 +173,11 @@ trell.traceback(path);
 ```
 //Perform posterior
 trell.posterior();
+
+//Perform Posterior decoding
+traceback_path path(hmm);
+trell.traceback_posterior(path);
+
 ```
 
 ####Nth-best Viterbi
@@ -194,7 +201,9 @@ trell.stochastic_traceback(paths, repetitions);
 
 ```
 
+***
 
+## 5. Outputting Results
 ```
 
 //Output traceback as State index
