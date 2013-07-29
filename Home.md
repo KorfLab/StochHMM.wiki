@@ -6,7 +6,7 @@
 3. [Installing/Compiling StochHMM](wiki/Install)
 4. [Running StochHMM](https://github.com/KorfLab/StochHMM/wiki/Running-StochHMM)
 	1. [Running Examples](wiki/Running-Examples)
-5. [Developing a HMM using StochHMM](wiki/Developing-HMM-using-StochHMM)
+5. [Developing a HMM using StochHMM](wiki/Developing-HMMs-using-StochHMM)
 6. File Formats
 	1. [Model File](wiki/Model-File)
 		1. [Model Information](wiki/Model-Information)
