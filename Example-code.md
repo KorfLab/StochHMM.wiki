@@ -6,6 +6,7 @@ This section is ordered as you would to create functions using the StochHMM C++ 
 4. Decoding
 5. Outputting Results
 
+***
 
 ##1. User-defined Functions
 Four categories of user-defined State functions are supported by StochHMM. See [State Functions](State-Functions)
@@ -110,6 +111,8 @@ double loaded(const double& val, const std::vector<double>* param){
 functions.assignPDFFunction("FAIR", *fair);
 functions.assignPDFFunction("LOADED", *loaded);
 ```
+
+***
 
 ##2. Import Model
 ```
