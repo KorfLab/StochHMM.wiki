@@ -1,6 +1,9 @@
-In the future, StochHMM source code will be available in a Tar-compressed archive.  However, currently it is only available by cloning the git repository.   StochHMM is located at Github and Google Code.   The git repositories are updated in tandem.
+Currently, StochHMM source code is available by cloning the git repository.   StochHMM is located at Github and Google Code.   The git repositories are updated in tandem.  StochHMM source code is also available in a Tar-gzipped archive. 
 
-# Compiling StochHMM using GNU make(Linux, Mac OS X, Windows)
+## Downloading from Google Code
+
+
+## Compiling StochHMM using GNU make(Linux, Mac OS X, Windows)
 ##1. Clone the StochHMM git repository
 Change to a directory were you would like to clone the StochHMM repository.   It will create a folder called StochHMM in your current directory
 
