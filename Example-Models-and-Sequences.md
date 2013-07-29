@@ -104,7 +104,7 @@ EMISSION:	TRACK1: P(X)
 ```
 
 ##SkewR model for R-loop
-Model created and used for 
+This model was created in collaboration with Paul Ginno to predict R-loop regions with in the Human genome.   This is the most stringent model(1M).
 
 Ginno,P.A. et al. (2012) R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters. Mol. Cell, 45, 814–825." 
 
