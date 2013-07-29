@@ -29,6 +29,6 @@
 	3. [Simple Dice](wiki/Dice)
 	4. [Dice with user-defined PDF](wiki/Dice-Continuous)
 8. [C++ Library](wiki/C---Library)
-	1. [Example Code]
+	1. [Example Code](wiki/Example-Code)
 
 9. [Additional Resources](wiki/Additional-Resources)
