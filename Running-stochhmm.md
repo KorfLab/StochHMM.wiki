@@ -49,13 +49,15 @@ A couple example model files have been provided.
 ```
 3_16_Eddy.hmm - GC rich model from Problem 3.16 of 
 	"Problems and Solutions in Biological Sequence Analysis. M. Borodovsky and S. Ekisheva. Cambridge
-	Press, UK (2006)"
+	 Press, UK (2006)"
 
 Dice.hmm - Dishonest Casino Dice model from pg 65 of 
 	"Biological Sequence Analysis: Probabilistic models of proteins and nucleic acids. R Durbin, S.
-	Eddy, A. Krogh, and G. Mitchison. Cambridge Press, UK (1998)"
+	 Eddy, A. Krogh, and G. Mitchison. Cambridge Press, UK (1998)"
 
-GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human genome. See "Ginno,P.A. et al. (2012) R-loop formation is a distinctive characteristic of unmethylated human CpG island promoters. Mol. Cell, 45, 814–825."
+GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human genome. See 
+	"Ginno,P.A. et al. (2012) R-loop formation is a distinctive characteristic of unmethylated human
+	 CpG island promoters. Mol. Cell, 45, 814–825."
 ```
 
 ```
