@@ -127,6 +127,28 @@ Position	FAIR	LOADED
 ...(output truncated)
 ```
 
+####Print Posterior decoding as GFF
+```
+$ stochhmm -model ../examples/Dice.hmm -seq ../examples/Dice.fa -posterior -gff
+#Score: 0
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	1	46	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	47	65	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	66	77	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	78	94	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	95	103	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	104	111	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	112	128	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	129	137	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	138	178	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	179	191	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	192	200	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	201	206	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	207	268	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	LOADED	269	288	.	+	.
+Eddy Dice TRACK_NAME:TRACK1	StochHMM	FAIR	289	299	.	+	.
+```
+
+
 ####Print GFF using Stochastic Viterbi algorithm 10 samples
 Reports the number of times the specific traceback path has occurred during the sampling
 ```
