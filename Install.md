@@ -4,7 +4,7 @@ Currently, StochHMM source code is available by cloning the git repository.   St
 #Getting StochHMM
 
 ## Downloading from Google Code
-[Download StochHMM](https://stochhmm.googlecode.com/files/StochHMM_v034.tar.gz)
+####[Download StochHMM](https://stochhmm.googlecode.com/files/StochHMM_v034.tar.gz)
 
 After downloading follow the compiling instructions
 
