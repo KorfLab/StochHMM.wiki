@@ -62,7 +62,7 @@ GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human gen
 ```
 
 ###Dice Model Examples
-
+Each example provides the command used and the output from StochHMM
 
 ####Print PATH_LABEL using Viterbi algorithm
 ```
