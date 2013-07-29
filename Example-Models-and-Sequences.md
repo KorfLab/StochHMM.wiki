@@ -49,7 +49,7 @@ EMISSION:	DICE: P(X)
 ```
 
 ##GC-rich Sequence Model
-Created from Problem 3.16 of "Problems and Solutions in Biological Sequence Analysis. M. Borodovsky and S. Ekisheva. Cambridge Press, UK (2006)"
+Created from Problem 3.16 of M. Borodovsky and S. Ekisheva., "Problems and Solutions in Biological Sequence Analysis.", Cambridge Press, UK (2006)
 ```
 #STOCHHMM MODEL FILE
 
