@@ -12,6 +12,7 @@ To run the StochHMM command-line application you'll need a model file and a sequ
 Dice.hmm - Dishonest Casino Dice model from pg 65 of "Biological Sequence Analysis: Probabilistic models of proteins and nucleic acids. R Durbin, S. Eddy, A. Krogh, and G. Mitchison. Cambridge Press, UK (1998)"
 
 GC-skew.hmm - SkewR model for predicting R-loop forming regions in the human genome. See
+```
 
 The command-line options are as follows:
 
