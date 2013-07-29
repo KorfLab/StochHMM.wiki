@@ -5,7 +5,10 @@ HMM to improve predictions. Finally, it adapts HMM algorithms to provide
 stochastic decoding giving researchers the ability to explore and rank
 sub-optimal predictions.
 
-To run the StochHMM command-line application you'll need a model file and a sequence.  
+To run the StochHMM command-line application you'll need a model file and a sequence.
+
+On command-line type:
+stochhmm -model <model file> -seq <sequence file> ...
 
 ##Command-line options:
 
