@@ -1,4 +1,3 @@
-#Running StochHMM Examples
 
 Scores are reported as natural log values.
 ***
