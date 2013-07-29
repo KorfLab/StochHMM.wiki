@@ -48,14 +48,15 @@ EMISSION:	DICE: P(X)
 //END
 ```
 
-##Dishonest Casino Model
+##GC-rich Sequence Model
+Created from Problem 3.16 of "Problems and Solutions in Biological Sequence Analysis. M. Borodovsky and S. Ekisheva. Cambridge Press, UK (2006)"
 ```
 #STOCHHMM MODEL FILE
 
 <MODEL INFORMATION>
 ======================================================
 MODEL_NAME:	GC Model
-MODEL_DESCRIPTION:	Taken from Problem 3.16 
+MODEL_DESCRIPTION:	Taken from Problem 3.16 from Problems and Solutions in Biological Sequence Analysis
 MODEL_CREATION_DATE:	August 28,2009
 
 
