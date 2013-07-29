@@ -4,4 +4,4 @@
 
 ####[StochHMM User Forum](https://groups.google.com/forum/#!forum/StochHMM-Forum)
 
-####For questions or comments about the website, please e-mail: [Korf Lab](korflab@ucdavis.edu)
+####For questions or comments, please e-mail: [Korf Lab](korflab@ucdavis.edu)
