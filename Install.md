@@ -23,7 +23,7 @@ $ git clone https://lottpaul@code.google.com/p/stochhmm/
 ```
 
 
-## Compiling StochHMM using GNU make(Linux, Mac OS X, Windows)
+# Compiling StochHMM using GNU make(Linux, Mac OS X, Windows)
 StochHMM uses the GNU automake tools to generate the make file and compile the library and executable
 If you downloaded the archive, please extract the files.
 
