@@ -2,36 +2,66 @@
 
 [Durbin, R., Eddy, S., Krogh, A., Mitchison, G., Biological Sequence Analysis: Probabilistic models of proteins and nucleic acids. Cambride University Press, 1998, pg 54]
 
-This model uses Continuous emission functions which are defined at compile time. 
+This model uses two PDF emission functions which are defined at compile time. 
 
-##Code added at Compile-Time
+## PDF Function code for the LOADED and FAIR states
 
 ```
-//Defined PDF function for fair di emissions. Return probability
-double fair(const double& val, const std::vector<double>* param){
-	return 0.167;
+//Defined PDF function for fair dice emissions. Return log of probability
+// 0.167 for everything.   Could be expanded to check for value and 
+// return a different value if we see a number outside the range of [1,6]
+double fair(const double val, const std::vector<double>* param){
+	return log(0.167);
 }
 
-//Loaded di function  Return probability
-double loaded(const double& val, const std::vector<double>* param){
+//Loaded dice function  Return probability of log(0.5), if dice roll is 6.
+//Returns log(0.1) otherwise.   
+double loaded(const double val, const std::vector<double>* param){
 	if (val == 6.0){
-		return 0.5;
+		return log(0.5);
 	}
 	
-	return 0.1;
+	return log(0.1);
 }
 
-...
+int main(int argc, const char * argv[])
+{	
+	srand(time(NULL));
 
-//Define State PDF Functions names- Correspond with those found in the model
-StateFuncs functions;
-functions.assignPDFFunction("FAIR", *fair);
-functions.assignPDFFunction("LOADED", *loaded);
+	model hmm; // HMM model 
+	StateFuncs functions;  //State functions
 
-...
-//Import Dice Model and hand import model function defined PDF functions
-hmm.import(model_file,&functions);
-...
+
+	//Define State PDF Functions names- Correspond with those found in the model
+	//Assign pointer to functions we defined above;
+	functions.assignPDFFunction("FAIR", *fair);
+	functions.assignPDFFunction("LOADED", *loaded);
+
+//Check that model argument is defined and import the model	
+	std::string model_file = "Dice_Continuous.hmm";
+	std::string seq_file   = "Dice_real.fa";
+
+	//Import model (Pass State functions to model import)
+	hmm.import(model_file,&functions);
+
+	//Import sequences
+	jobs.loadSeqs(hmm, seq_file, FASTA);
+    
+	seqJob *job=jobs.getJob();
+    
+	//Create Trellis
+	trellis test_trellis(job->getModel(),job->getSeqs());
+    
+	//Perform Viterbi
+	test_trellis.viterbi();
+	
+	//Get traceback and print the labels
+	traceback_path test(job->getModel());
+	test_trellis.traceback(test);
+	test.print_label();
+	
+	return 0;
+}
 ```
 
 ##MODEL FILE
