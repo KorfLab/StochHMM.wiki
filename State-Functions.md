@@ -64,10 +64,15 @@ The transition function returns a double and must have the form ```double MyFunc
 
 
 ###Transition TAG
+
 FUNCTION:  Function Name to use
+
 TRACK:  Name of Track to use
+
 SCALE: (optional) Scaling parameter to use to scale the score
+
 TRACEBACK LABELS:  see valid Traceback Labels below
+
 COMBINE TAG: see valid Combine tags below
 
 ####Traceback Labels:  (Alternate TAG separated by "/")
