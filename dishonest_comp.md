@@ -1,6 +1,6 @@
 #Comparison of Dishonest Casino Models in R-HMM, Mamot, HMMoc, and StochHMM.
 
-##R HMM Model  Adapted from (R HMM Library)[http://cran.r-project.org/web/packages/HMM/HMM.pdf]
+##R HMM Model  Adapted from [R HMM Library](http://cran.r-project.org/web/packages/HMM/HMM.pdf)
 ```
 library(HMM)
 args = commandArgs(trailingOnly = TRUE);
