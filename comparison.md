@@ -1,3 +1,5 @@
+
+
 I've been asked lately how does StochHMM compare to existing HMM solutions and where does it fit in exactly.
 In particular, how does it compare to HMMoc?
 
