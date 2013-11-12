@@ -19,7 +19,11 @@ First, StochHMM requires a lot less programming knowledge to implement a simple 
 
 Second, StochHMM doesn't support pair, generalized HMMs. But it does support a lot of features that allows it to be adapted. Many features can be accessed without coding a line of C++. But just a few lines of code in the main function can allow it to call utilities like HMMer from within the Viterbi algorithm, work as a inhomogeneous HMM for classifying parental origin of haplotypes, use user-defined functions as transitions or emissions.
 
-Third, almost everyone is interested in speed and memory efficiency. To help with the comparison, I've ran some simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5). All programs using Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usage for Mamot, HMMoc-derived programs, StochHMM were performed using the Instrument's Memory Allocation profiling tool.
+Third, almost everyone is interested in speed and memory efficiency compared to HMMoc. To help with the comparison, I've ran some simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5 with 16GB DDR3 memory). All programs using Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. 
+
+Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using (RHMM script)[rscript] from the command-line and memory usage was evaluated by totaling the total memory in displayed by gc().
+
+Time was evaluated using unix time function and all values reported are the user time.
 
 ##Dishonest Casino Benchmark
 
@@ -35,12 +39,12 @@ Third, almost everyone is interested in speed and memory efficiency. To help wit
 
 ###Memory (Megabytes): Dishonest Casino HMM on Dice Sequence
 
-| Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
-| -------------------- |:--------:|:---------:|:--------:|:--------:|
-| 300                  | 4.60     | 0.08      |  21.00   |  0.07    |
-| 300000               | 4.60     | 12.76     |  79.50   |  32.45   |
-| 3000000              | 4.60     | 145.45    |  444.20  |  300.64  |
-| 30000000             | 4.60     | 1360.00   |  4517.00 |  2300    |
+| Sequence Length (bp) |   Mamot  | StochHMM      |  R-HMM   |  HMMoc   |
+| -------------------- |:--------:|:-------------:|:--------:|:--------:|
+| 300                  | 4.60     | 0.08          |  21.00   |  0.07    |
+| 300000               | 4.60     | **12.76**     |  79.50   |  32.45   |
+| 3000000              | 4.60     | **145.45**    |  444.20  |  300.64  |
+| 30000000             | 4.60     | **1360.00**   |  4517.00 |  2300    |
 
 ##Posterior Algorithm
 
