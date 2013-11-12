@@ -3,7 +3,7 @@
 
 1. [Introduction](wiki/Introduction)
 2. [Features](wiki/Features)
-3. [Comparison to Mamot/R-HMM/HMMoc](wiki/comparison)
+3. [Comparison to Mamot / R-HMM / HMMoc](wiki/comparison)
 4. [Installing/Compiling StochHMM](wiki/Install)
 5. [Running StochHMM](https://github.com/KorfLab/StochHMM/wiki/Running-StochHMM)
 	1. [Running Examples](wiki/Running-Examples)
