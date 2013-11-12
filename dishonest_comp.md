@@ -11,12 +11,12 @@ seqFile = args[1];
 #Flag for Viterbi (if 1 then perform viterbi, otherwise perform posterior)
 viterbi = as.numeric(args[2])
 
-alphabet = c(1,2,3,4,5,6)
+alphabet = c(1, 2, 3, 4, 5, 6)
 states = c("Fair", "Loaded")
 
 #State Emissions
-fair = c(1/6,1/6,1/6,1/6,1/6,1/6)
-loaded = c(0.1,0.1,0.1,0.1,0.1,0.5)
+fair = c(1/6, 1/6, 1/6, 1/6, 1/6, 1/6)
+loaded = c(0.1, 0.1, 0.1, 0.1, 0.1, 0.5)
 
 #Transition matrix
 transProbs = matrix(c(0.99, 0.01, 0.02, 0.98), c(2,2), byrow = TRUE)
