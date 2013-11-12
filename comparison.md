@@ -1,10 +1,23 @@
 #Comparison of StochHMM with other Compilers, Libraries, Toolboxes, Implementation Applications
 
-I've been asked lately how does StochHMM compare to existing HMM solutions and where does it fit in exactly.
-In particular, how does it compare to HMMoc?
+I've been asked, how does StochHMM compare to existing HMM solutions and where does it fit in exactly?
+ 
+First, StochHMM is written and focused on being more accessible and easier to implement HMM's for the biologist and bioinformatician. So, this comparison is going to focus on the tools that have been published in bioinformatics journals. 
 
-To answer that question, I've looked around and compiled a list of HMM utilities, their features, and what StochHMM has or doesn't have. This page isn't an all against all comparison by any means, that would be a paper in itself. 
+Secondly, StochHMM isn't the holy grail of HMMs; it focuses on the traditional HMM. I wish I had funding and time to make it the swiss army knife of HMMs(pair,generalized,inhomogeneous), but I don't. When I started on StochHMM I was a wet lab biologist that was frustrated with existing implementation tools. My focus on StochHMM has been to make it easier implement and understand the model files, flexible so that the models can be adapted to many different situations, accessible to people with minimal bioinformatics skills, and lastly somewhat memory efficient and fast.
+
+To answer that question, I've compiled a list of HMM utilities, their features, and what StochHMM has or doesn't have. This page isn't an all against all comparison by any means, that would be a paper in itself.
+
 
 ![ComparisonTable](comparison_table.png)
 
-Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008) 
+Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008)
+
+One of the most common questions that I get from bioinformaticians is: How does it compare to HMMoc? 
+
+First, StochHMM requires a lot less programming knowledge to implement a simple model like the common Dishonest Casino model. (see Dishonest Casino Compared)[dishonest_comp] Researchers can create, run, and quickly adapt a model without ever writing a line of code. Something that isn't possible with HMMoc. This makes it a lot more accessible to non-bioinformaticians. I have introduced StochHMM to non-bioinformaticians and they are now making very simple and some very complex HMMs to analyze data in ways that they were inaccessible to them before. 
+
+Second, StochHMM doesn't support pair, generalized HMMs. But it does support a lot of features that allows it to be adapted. Many features can be accessed without coding a line of C++. But just a few lines of code in the main function can allow it to call utilities like HMMer from within the Viterbi algorithm, work as a inhomogeneous HMM for classifying parental origin of haplotypes, use user-defined functions as transitions or emissions.
+
+
+      
