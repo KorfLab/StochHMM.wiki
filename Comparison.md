@@ -15,15 +15,13 @@ To help answer the comparison question, I've compiled a list of HMM utilities, t
 
 One of the most common questions that I get from bioinformaticians is: How does it compare to HMMoc? 
 
-First, StochHMM requires a lot less programming knowledge to implement a simple model like the common Dishonest Casino model. Researchers can create, run, and quickly adapt a model without ever writing a line of code. Something that isn't possible with HMMoc. This makes it a lot more accessible to non-bioinformaticians. I have introduced StochHMM to non-bioinformaticians and they are now making very simple and some very complex HMMs to analyze data in ways that they were inaccessible to them before. 
+First, StochHMM requires a lot less programming knowledge to implement a simple model like the Dishonest Casino model. Researchers can create, run, and quickly adapt a model without ever writing a line of code. Something that isn't possible with HMMoc. This makes it a lot more accessible to non-programmers.  
 
-Second, StochHMM doesn't support pair, generalized HMMs. But it does support a lot of features that allows it to be adapted. Many features can be accessed without coding a line of C++. But just a few lines of code in the main function can allow it to call utilities like HMMer from within the Viterbi algorithm, work as a inhomogeneous HMM for classifying parental origin of haplotypes, use user-defined functions as transitions or emissions.
+Second, StochHMM doesn't support pair, generalized HMMs, which are supported in HMMoc. But it does support a lot of features that allows it to be adapted to unique research problems. Many features can be accessed without coding a line of C++. But just a few lines of code in the main function can allow it to call utilities like HMMer from within the Viterbi algorithm, work as a inhomogeneous HMM for classifying parental origin of haplotypes, use user-defined functions as transitions or emissions. Linking function to emissions and transitions isn't supported in HMMoc.
 
-Third, almost everyone is interested in speed and memory efficiency compared to HMMoc. To help with the comparison, I've ran some simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5 with 16GB DDR3 memory). All programs using Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. 
+Third, almost everyone is interested in speed and memory efficiency compared to HMMoc. I've ran a simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5 with 16GB DDR3 memory) using the infamous Dishonest Casino model.  This is a traditional 0th order HMM consisting of 2 ergodic states.  I used a zeroth order model, so R HMM library and Mamot could also include in the comparison.
 
-Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using (RHMM script)[dishonest_comp] from the command-line and memory usage was evaluated by totaling the total memory in displayed by gc().
-
-Time was evaluated using unix time function and all values reported are the user time.
+The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using a(R HMM script)[dishonest_comp] from the command-line and memory usage was approximated by totaling the memory in displayed by gc(). Time was evaluated using unix time function and all values reported are the *user* time.   The best values between HMMoc and StochHMM are highlighted in each table.
 
 ##Dishonest Casino Benchmark
 
@@ -48,8 +46,6 @@ Time was evaluated using unix time function and all values reported are the user
 | 3000000              | 4.60     | **145.45**    |  444.20  |  300.64  |
 | 30000000             | 4.60     | **1360.00**   |  4517.00 |  2300    |
 
-
-  
 
 ##Posterior Algorithm
 
@@ -83,20 +79,18 @@ For the Viterbi algorithm, HMMoc is approx **1.7x** faster than StochHMM.  Howev
 
 For the Posterior algorithm, StochHMM is approx 2.8x faster than HMMoc, while HMMoc uses **69%** of the memory. 
 
-
 One important component that wasn't taken into account for the benchmark is the **development time** to get the model running. Each of these programs comes with the Dishonest Casino model in one form or another.  So, how long did it take to get them up and running? 
 
 Under OS X Mavericks, Mamot wouldn't compile without fixing some minor things. Must prefix all of the many "cout,cerr,and endl" with std:: .  On Centos 5.1, it compiles just fine. So, depending on what system you are compiling on, you may need to spend a few minutes fixing the code. Import of the sequence and writing results are handled completely.
 
-On the other hand, HMMoc require development time.  HMMoc generates the HMM code, but then the programming begins. You'll need a function to import the sequence and then call the appropriate HMM functions and output the processed data. Based on the example code provided in HMMoc, I copied what I needed and wrote a very quick and ugly fasta import function.  I used the print function that was supplied in the original example, but piped the results to a file.  In total, I spent 30 minutes getting it up and running. 
-
+On the other hand, HMMoc require development time.  HMMoc generates the HMM C++ code, but then the programming begins. You'll need a function to import the sequence and then call the appropriate HMM functions and output the processed data. Based on the example code provided in HMMoc, I copied what I needed and wrote a very quick and ugly fasta import function.  I used the print function that was supplied in the original example, but piped the results to a file.  In total, I spent 30 minutes getting it up and running. 
 
 However, if you are writing your own model expect to spend a lot more time working through the examples. Mamot has a very simple format that appears easy to write and understand.  HMMoc will take a little while 
 to figure out what the XML model template code is doing and making sure that you have the correct XML formatting.  Documentation for both of these utilities aren't extensive, so look at the examples.
 
+I've tried to document StochHMM's model format extensively and I am working on improving the amount of detail and examples.
 
-
-
+If you have any question or comments, please feel free to contact me.  
 
 
       
