@@ -66,6 +66,9 @@ int main(int argc, const char * argv[])
 
 ##MODEL FILE
 
+**Note**: The parameters in this model are not used and are only supplied to illustrate how they are passed to the function.  The fair function will receive a vector composed of [1,2,3,4,5].  In a different, model the parameters could be used to describe the parameters of a probability distribution fucntion, or the index to a table to use for emissions.
+
+
 ```
 #STOCHHMM MODEL FILE
 <MODEL INFORMATION>
