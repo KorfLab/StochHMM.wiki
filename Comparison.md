@@ -11,7 +11,7 @@ To help answer the comparison question, I've compiled a list of HMM utilities, t
 
 ![ComparisonTable](comparison_table.png)
 
-**Table:** Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008)
+**Table:** Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008; Himmelmann, 2010)
 
 
 You'll notice that StochHMM is listed under Libraries and Implementation Tools.  This is because it is supplied as both.  The implementation tool allows for quick implemenatation and testing of traditional HMM models for programmers and non-programmers alike. The application at it's core is just the Library.  The library allows programmers to extend and adapt the traditional HMM in different ways.
@@ -97,4 +97,10 @@ I've tried to document StochHMM's model format extensively and I am working on i
 If you have any question or comments, please feel free to contact me.  
 
 
+1. Lunter,G. (2007) HMMoC--a compiler for hidden Markov models. BIOINFORMATICS, 23, 2485–2487.
+2. Lam,T.Y. and Meyer,I.M. (2009b) HMMCONVERTER 1.0: a toolbox for hidden Markov models. Nucleic Acids Res, 37, e139–e139.
+3. Schliep,A. et al. (2003) Using hidden Markov models to analyze gene expression time course data. BIOINFORMATICS, 19 Suppl 1, i255–63.
+4. Sand,A. et al. (2010) HMMlib: A C++ Library for General Hidden Markov Models Exploiting Modern CPUs. CORD Conference Proceedings, 126–134.
+5. Schütz,F. and Delorenzi,M. (2008) MAMOT: hidden Markov modeling tool. BIOINFORMATICS, 24, 1399–1400.
+6. Himmelmann, L. (2010) R Package "HMM". http://cran.r-project.org/web/packages/HMM/HMM.pdf
       
