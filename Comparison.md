@@ -24,24 +24,43 @@ Third, almost everyone is interested in speed and memory efficiency. To help wit
 ##Dishonest Casino Benchmark
 
 **Note: Mamot is limited to 300,000bp sequences.  If longer sequences are supplied they are split into 300K chunks and ran separately.
+##Viterbi Algorithm
+###Time (seconds): Dishonest Casino HMM on Dice Sequence 
 
-###Time: Viterbi Algorithm on Dice Sequence
+| Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
+| -------------------- |:--------:|:---------:|:--------:|:--------:|
+| 300                  | 0.005    | 0.005     |  0.232   |  0.004   |
+| 300000               | 0.247    | 0.218     |  20.449  |  0.124   |
+| 3000000              | 19.724   | 2.056     | 213.206  |  1.229   |
+| 30000000             | 211.187  | 19.453    | 2534.004 |  11.331  |
 
-| Sequence Length |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
-| --------------- |:--------:|:---------:|:--------:|:--------:|
-| 300             | 0.005    | 0.005     |  0.232   |  0.004   |
-| 300000          | 0.247    | 0.218     |  20.449  |  0.124   |
-| 3000000         | 19.724   | 2.056     | 213.206  |  1.229   |
-| 30000000        | 211.187  | 19.453    | 2534.004 |  11.331  |
+###Memory (Megabytes): Dishonest Casino HMM on Dice Sequence
 
-###Memory: Viterbi Algorithm on Dice Sequence in Megabytes
+| Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
+| -------------------- |:--------:|:---------:|:--------:|:--------:|
+| 300                  | 4.6      | 0.082     |  21      |  0.066   |
+| 300000               | 4.6      | 16        |  79.5    |  56.39   |
+| 3000000              | 4.6      | 157       |  444.2   |  470.37  |
+| 30000000             | 4.6      | 1046      |  4517    |  3800    |
 
-| Sequence Length |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
-| --------------- |:--------:|:---------:|:--------:|:--------:|
-| 300             | 4.6      | 0.082     |  21      |  0.066   |
-| 300000          | 4.6      | 16        |  79.5    |  56.39   |
-| 3000000         | 4.6      | 157       |  444.2   |  470.37  |
-| 30000000        | 4.6      | 1046      |  4517    |  3800    |
+##Posterior Algorithm
 
+###Time (seconds): Dishonest Casino HMM on Dice Sequence
+
+| Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
+| -------------------- |:--------:|:---------:|:--------:|:--------:|
+| 300                  | 0.045    | 0.005     |  0.262   |  0.006   |
+| 300000               | 0.120    | 0.498     |  34.896  |  1.452   |
+| 3000000              | 0.809    | 5.255     | 369.684  |  15.241  |
+| 30000000             | 7.271    | 52.797    |   ---    |  148.121 |
+
+###Memory (Megabytes): Dishonest Casino HMM on Dice Sequence
+
+| Sequence Length (bp) |   Mamot    | StochHMM  |  R-HMM   |  HMMoc   |
+| -------------------- |:----------:|:---------:|:--------:|:--------:|
+| 300                  | 48.09      | 0.087     |  21.6    |  0.024   |
+| 300000               | 48.09      | 15.09     |  71.4    |  10.46   |
+| 3000000              | 48.09      | 148.26    |  589.1   |  102.43  |
+| 30000000             | 50.7       | 1430      |    ---   |  1008.16 |
 
       
