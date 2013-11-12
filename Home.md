@@ -29,7 +29,11 @@
 	1. [Simple CpG](wiki/CpG)
 	2. [CpG with Ambiguous](wiki/Cpg_ambiguous)
 	3. [Simple Dice](wiki/Dice)
+	4. [User-Defined Emissions Dishonest Casino](wiki/User-Dice)
 	4. [Dice with user-defined PDF](wiki/Dice-Continuous)
+	5. [Multiple Independent Emissions](wiki/Multi-Independent)
+	6. [Multiple Joint Emissions](wiki/Multi-Joint)
+
 8. [C++ Library](wiki/C---Library)
 	1. [Example Code](wiki/Example-code)
 	2. [StochHMM main explained](wiki/stochhmm-main)
