@@ -45,7 +45,7 @@ gc()
 ```
 
 
-##Mamot Model
+##[Mamot Model](http://bcf.isb-sib.ch/mamot/)
 ```
 # HMM for the "dishonest casino" presented by Durbin, Eddy, Krogh, Mitchison 
 # in "Biological sequence analysis" (Cambridge University Press, 1998).
@@ -72,7 +72,7 @@ NULLMODEL:  0.1666  0.1666  0.1666  0.1666  0.1666  0.1666
 ```
 
 
-#HMMoc
+#[HMMoc](http://genserv.anat.ox.ac.uk/downloads/software/hmmoc/)
 ```
 <?xml version="1.0"?>
 <!--
