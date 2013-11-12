@@ -11,7 +11,7 @@ To help answer the comparison question, I've compiled a list of HMM utilities, t
 
 ![ComparisonTable](comparison_table.png)
 
-Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008)
+**Table:** Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008)
 
 One of the most common questions that I get from bioinformaticians is: How does it compare to HMMoc? 
 
