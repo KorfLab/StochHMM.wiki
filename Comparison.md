@@ -23,6 +23,25 @@ Third, almost everyone is interested in speed and memory efficiency. To help wit
 
 ##Dishonest Casino Benchmark
 
+**Note: Mamot is limited to 300,000bp sequences.  If longer sequences are supplied they are split into 300K chunks and ran separately.
+
+###Time: Viterbi Algorithm on Dice Sequence
+
+| Sequence Length |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
+| --------------- |:--------:|:---------:|:--------:|:--------:|
+| 300             | 0.005    | 0.005     |  0.232   |  0.004   |
+| 300000          | 0.247    | 0.218     |  20.449  |  0.124   |
+| 3000000         | 19.724   | 2.056     | 213.206  |  1.229   |
+| 30000000        | 211.187  | 19.453    | 2534.004 |  11.331  |
+
+###Memory: Viterbi Algorithm on Dice Sequence in Megabytes
+
+| Sequence Length |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
+| --------------- |:--------:|:---------:|:--------:|:--------:|
+| 300             | 4.6      | 0.082     |  21      |  0.066   |
+| 300000          | 4.6      | 16        |  79.5    |  56.39   |
+| 3000000         | 4.6      | 157       |  444.2   |  470.37  |
+| 30000000        | 4.6      | 1046      |  4517    |  3800    |
 
 
       
