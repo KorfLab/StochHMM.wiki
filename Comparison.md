@@ -15,17 +15,19 @@ To help answer the comparison question, I've compiled a list of HMM utilities, t
 
 One of the most common questions that I get from bioinformaticians is: How does it compare to HMMoc? 
 
-First, StochHMM requires a lot less programming knowledge to implement a simple model like the common Dishonest Casino model. [see Dishonest Casino Compared](dishonest_comp) Researchers can create, run, and quickly adapt a model without ever writing a line of code. Something that isn't possible with HMMoc. This makes it a lot more accessible to non-bioinformaticians. I have introduced StochHMM to non-bioinformaticians and they are now making very simple and some very complex HMMs to analyze data in ways that they were inaccessible to them before. 
+First, StochHMM requires a lot less programming knowledge to implement a simple model like the common Dishonest Casino model. Researchers can create, run, and quickly adapt a model without ever writing a line of code. Something that isn't possible with HMMoc. This makes it a lot more accessible to non-bioinformaticians. I have introduced StochHMM to non-bioinformaticians and they are now making very simple and some very complex HMMs to analyze data in ways that they were inaccessible to them before. 
 
 Second, StochHMM doesn't support pair, generalized HMMs. But it does support a lot of features that allows it to be adapted. Many features can be accessed without coding a line of C++. But just a few lines of code in the main function can allow it to call utilities like HMMer from within the Viterbi algorithm, work as a inhomogeneous HMM for classifying parental origin of haplotypes, use user-defined functions as transitions or emissions.
 
 Third, almost everyone is interested in speed and memory efficiency compared to HMMoc. To help with the comparison, I've ran some simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5 with 16GB DDR3 memory). All programs using Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. 
 
-Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using (RHMM script)[rscript] from the command-line and memory usage was evaluated by totaling the total memory in displayed by gc().
+Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using (RHMM script)[dishonest_comp] from the command-line and memory usage was evaluated by totaling the total memory in displayed by gc().
 
 Time was evaluated using unix time function and all values reported are the user time.
 
 ##Dishonest Casino Benchmark
+
+[Click here to see Dishonest Casino Model files used in benchmark](dishonest_comp)
 
 ##Viterbi Algorithm
 ###Time (seconds): Dishonest Casino HMM on Dice Sequence 
