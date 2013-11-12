@@ -13,7 +13,11 @@ To help answer the comparison question, I've compiled a list of HMM utilities, t
 
 **Table:** Comparison of features available in existing HMM compilers, libraries, toolkits, and applications. StochHMM is included in both Libraries and Applications because it is provided as both. (Lunter, 2007; Lam and Meyer, 2009b; Schliep et al., 2003; Sand et al., 2010; Schütz and Delorenzi, 2008)
 
-One of the most common questions that I get from bioinformaticians is: How does it compare to HMMoc? 
+
+You'll notice that StochHMM is listed under Libraries and Implementation Tools.  This is because it is supplied as both.  The implementation tool allows for quick implemenatation and testing of traditional HMM models for programmers and non-programmers alike. The application at it's core is just the Library.  The library allows programmers to extend and adapt the traditional HMM in different ways.
+
+
+####One of the most common questions that I get from bioinformaticians is: How does it compare to HMMoc? 
 
 First, StochHMM requires a lot less programming knowledge to implement a simple model like the Dishonest Casino model. Researchers can create, run, and quickly adapt a model without ever writing a line of code. Something that isn't possible with HMMoc. This makes it a lot more accessible to non-programmers.  
 
