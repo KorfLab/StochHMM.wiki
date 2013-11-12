@@ -1,18 +1,30 @@
 #Comparison of Dishonest Casino Models in R-HMM, Mamot, HMMoc, and StochHMM.
 
-##R HMM Model  Adapted from ()[http://www.stanford.edu/class/stats366/hmmR2.html]
+##R HMM Model  Adapted from (R HMM Library)[http://cran.r-project.org/web/packages/HMM/HMM.pdf]
 ```
-require(HMM)
+library(HMM)
 args = commandArgs(trailingOnly = TRUE);
+
+#Name of dice roll file (which is comma separated)
 seqFile = args[1];
+
+#Flag for Viterbi (if 1 then perform viterbi, otherwise perform posterior)
 viterbi = as.numeric(args[2])
-States = c("Fair", "Unfair")
-Symbols = 1:6
-transProbs = matrix(c(0.99, 0.01, 0.02, 0.98), c(length(States),
-                                                 length(States)), byrow = TRUE)
-emissionProbs = matrix(c(rep(1/6, 6), c(rep(0.1, 5), 0.5)),
-                       c(length(States), length(Symbols)), byrow = TRUE)
-hmm = initHMM(States, Symbols, transProbs = transProbs, emissionProbs = emissionProbs)
+
+alphabet = c(1,2,3,4,5,6)
+states = c("Fair", "Loaded")
+
+#State Emissions
+fair = c(1/6,1/6,1/6,1/6,1/6,1/6)
+loaded = c(0.1,0.1,0.1,0.1,0.1,0.5)
+
+#Transition matrix
+transProbs = matrix(c(0.99, 0.01, 0.02, 0.98), c(2,2), byrow = TRUE)
+
+#Emission Matrix
+emissionProbs = matrix(fair, loaded), c(2, 2), byrow = TRUE)
+
+hmm = initHMM(states, alphabet, transProbs = transProbs, emissionProbs = emissionProbs)
 
 observations = scan(file = seqFile,sep=",")
 
@@ -31,6 +43,7 @@ if (viterbi == 0){
 
 gc()
 ```
+
 
 ##Mamot Model
 ```
