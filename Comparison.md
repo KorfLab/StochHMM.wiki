@@ -23,7 +23,6 @@ Third, almost everyone is interested in speed and memory efficiency. To help wit
 
 ##Dishonest Casino Benchmark
 
-**Note: Mamot is limited to 300,000bp sequences.  If longer sequences are supplied they are split into 300K chunks and ran separately.
 ##Viterbi Algorithm
 ###Time (seconds): Dishonest Casino HMM on Dice Sequence 
 
@@ -38,10 +37,10 @@ Third, almost everyone is interested in speed and memory efficiency. To help wit
 
 | Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
 | -------------------- |:--------:|:---------:|:--------:|:--------:|
-| 300                  | 4.6      | 0.082     |  21      |  0.066   |
-| 300000               | 4.6      | 16        |  79.5    |  56.39   |
-| 3000000              | 4.6      | 157       |  444.2   |  470.37  |
-| 30000000             | 4.6      | 1046      |  4517    |  3800    |
+| 300                  | 4.60     | 0.08      |  21.00   |  0.07    |
+| 300000               | 4.60     | 12.76     |  79.50   |  32.45   |
+| 3000000              | 4.60     | 145.45    |  444.20  |  300.64  |
+| 30000000             | 4.60     | 1360.00   |  4517.00 |  2300    |
 
 ##Posterior Algorithm
 
@@ -58,9 +57,18 @@ Third, almost everyone is interested in speed and memory efficiency. To help wit
 
 | Sequence Length (bp) |   Mamot    | StochHMM  |  R-HMM   |  HMMoc   |
 | -------------------- |:----------:|:---------:|:--------:|:--------:|
-| 300                  | 48.09      | 0.087     |  21.6    |  0.024   |
-| 300000               | 48.09      | 15.09     |  71.4    |  10.46   |
-| 3000000              | 48.09      | 148.26    |  589.1   |  102.43  |
-| 30000000             | 50.7       | 1430      |    ---   |  1008.16 |
+| 300                  | 48.07      | 0.01      |  21.6    |  0.01    |
+| 300000               | 48.07      | 14.55     |  71.4    |  9.45    |
+| 3000000              | 48.07      | 144.23    |  589.1   |  94.42   |
+| 30000000             | 48.07      | 1400.00   |    ---   |  976.15  |
+
+
+*Note: Mamot is limited to 300,000bp and must be alphabetic.  If longer sequences are supplied they are split into 300K chunks and ran separately. The sequences were supplied as alphabetic (1=a, 2=b, 3=c, 4=d, 5=e, 6=f)*
+
+*Note: R-HMM was run from the command-line and memory was evaluated using gc() function.  (see RHMM script)*
+
+
+
+
 
       
