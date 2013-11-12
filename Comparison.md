@@ -46,6 +46,9 @@ Time was evaluated using unix time function and all values reported are the user
 | 3000000              | 4.60     | **145.45**    |  444.20  |  300.64  |
 | 30000000             | 4.60     | **1360.00**   |  4517.00 |  2300    |
 
+
+  
+
 ##Posterior Algorithm
 
 ###Time (seconds): Dishonest Casino HMM on Dice Sequence
@@ -70,6 +73,25 @@ Time was evaluated using unix time function and all values reported are the user
 *Note: Mamot is limited to 300,000bp and must be alphabetic.  If longer sequences are supplied they are split into 300K chunks and ran separately. The sequences were supplied as alphabetic (1=a, 2=b, 3=c, 4=d, 5=e, 6=f)*
 
 *Note: R-HMM was run from the command-line and memory was evaluated using gc() function.  (see RHMM script)*
+
+
+#Comparison Results & Conclusions
+
+For the Viterbi algorithm, HMMoc is approx **1.7x** faster than StochHMM.  However, StochHMM uses **59%** of the memory that HMMoc used for the Dishonest Casino analysis.  
+
+For the Posterior algorithm, StochHMM is approx 2.8x faster than HMMoc, while HMMoc uses **69%** of the memory. 
+
+
+One important component that wasn't taken into account for the benchmark is the **development time** to get the model running. Each of these programs comes with the Dishonest Casino model in one form or another.  So, how long did it take to get them up and running? 
+
+Under OS X Mavericks, Mamot wouldn't compile without fixing some minor things. Must prefix all of the many "cout,cerr,and endl" with std:: .  On Centos 5.1, it compiles just fine. So, depending on what system you are compiling on, you may need to spend a few minutes fixing the code. Import of the sequence and writing results are handled completely.
+
+On the other hand, HMMoc require development time.  HMMoc generates the HMM code, but then the programming begins. You'll need a function to import the sequence and then call the appropriate HMM functions and output the processed data. Based on the example code provided in HMMoc, I copied what I needed and wrote a very quick and ugly fasta import function.  I used the print function that was supplied in the original example, but piped the results to a file.  In total, I spent 30 minutes getting it up and running. 
+
+
+However, if you are writing your own model expect to spend a lot more time working through the examples. Mamot has a very simple format that appears easy to write and understand.  HMMoc will take a little while 
+to figure out what the XML model template code is doing and making sure that you have the correct XML formatting.  Documentation for both of these utilities aren't extensive, so look at the examples.
+
 
 
 
