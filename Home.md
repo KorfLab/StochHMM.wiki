@@ -1,7 +1,7 @@
 #StochHMM
 ##A flexible Hidden Markov Model Framework in C++
 
-**News:** Check out how Matthew Porter used StochHMM to plug in custom functions to state emissions in order to  quickly create a HMM to annotate copy number from SAM files. [Ploidamatic](https://github.com/KorfLab/Ploidamatic)  Manuscript submitted for review at Oxford Bioinformatics.
+**News:** Check out how Matthew Porter used StochHMM to plug in custom functions to state emissions in order to  quickly create a HMM to annotate copy number from SAM files. [Ploidamatic](https://github.com/KorfLab/Ploidamatic)  *Manuscript submitted for review at Oxford Bioinformatics.*
 
 1. [Introduction](wiki/Introduction)
 2. **NEW** [Comparison to Mamot / R-HMM / HMMoc](wiki/comparison)
