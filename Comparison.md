@@ -25,7 +25,7 @@ Second, StochHMM doesn't support pair, generalized HMMs, which are supported in 
 
 Third, almost everyone is interested in speed and memory efficiency compared to HMMoc. I've ran a simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5 with 16GB DDR3 memory) using the infamous Dishonest Casino model.  This is a traditional 0th order HMM consisting of 2 interconnected states.  I used a zeroth order model, so R HMM library and Mamot could also include in the comparison.
 
-The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using an (R HMM script)[dishonest_comp] from the command-line and memory usage was approximated by totaling the memory in displayed by gc(). Time was evaluated using unix time function and all values reported as the average of 10 runs (user+sys) time.   The best values between HMMoc and StochHMM are highlighted in each table.
+The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using an [R HMM script](dishonest_comp) from the command-line and memory usage was approximated by totaling the memory in displayed by gc(). Time was evaluated using unix time function and all values reported as the average of 10 runs (user+sys) time.   The best values between HMMoc and StochHMM are highlighted in each table.
 
 ##Dishonest Casino Benchmark
 
