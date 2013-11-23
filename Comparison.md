@@ -81,7 +81,7 @@ The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usa
 
 For the Viterbi algorithm, HMMoc is approx **1.7x** faster than StochHMM.  However, StochHMM uses **59%** of the memory that HMMoc used for the Dishonest Casino analysis.  
 
-For the Posterior algorithm, StochHMM is approx **2.8x** faster than HMMoc, while HMMoc uses **69%** of the memory. 
+For the Posterior algorithm, StochHMM is approx **2.5x** faster than HMMoc, while HMMoc uses **69%** of the memory. 
 
 One important component that wasn't taken into account for the benchmark is the **development time** to get the model running. Each of these programs comes with the Dishonest Casino model in one form or another.  So, how long did it take to get them up and running? 
 
