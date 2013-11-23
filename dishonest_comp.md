@@ -72,7 +72,7 @@ loaded = c(0.1, 0.1, 0.1, 0.1, 0.1, 0.5)
 transProbs = matrix(c(0.99, 0.01, 0.02, 0.98), c(2,2), byrow = TRUE)
 
 #Emission Matrix
-emissionProbs = matrix(fair, loaded), c(2, 2), byrow = TRUE)
+emissionProbs = matrix(c(fair, loaded), c(2, 2), byrow = TRUE)
 
 hmm = initHMM(states, alphabet, transProbs = transProbs, emissionProbs = emissionProbs)
 
