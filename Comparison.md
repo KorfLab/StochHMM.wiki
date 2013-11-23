@@ -25,7 +25,7 @@ Second, StochHMM doesn't support pair, generalized HMMs, which are supported in 
 
 Third, almost everyone is interested in speed and memory efficiency compared to HMMoc. I've ran a simple benchmarks on a 13" MacBook Pro (2.5Ghz Intel Core i5 with 16GB DDR3 memory) using the infamous Dishonest Casino model.  This is a traditional 0th order HMM consisting of 2 ergodic states.  I used a zeroth order model, so R HMM library and Mamot could also include in the comparison.
 
-The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using a(R HMM script)[dishonest_comp] from the command-line and memory usage was approximated by totaling the memory in displayed by gc(). Time was evaluated using unix time function and all values reported are the *user* time.   The best values between HMMoc and StochHMM are highlighted in each table.
+The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usage for Mamot, HMMoc-derived programs, and StochHMM were performed using the Instrument's Memory Allocation profiling tool. R was ran using an (R HMM script)[dishonest_comp] from the command-line and memory usage was approximated by totaling the memory in displayed by gc(). Time was evaluated using unix time function and all values reported as the average of 10 runs (user+sys) time.   The best values between HMMoc and StochHMM are highlighted in each table.
 
 ##Dishonest Casino Benchmark
 
@@ -34,12 +34,12 @@ The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usa
 ##Viterbi Algorithm
 ###Time (seconds): Dishonest Casino HMM on Dice Sequence 
 
-| Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc   |
+| Sequence Length (bp) |   Mamot  | StochHMM  |  R-HMM   |  HMMoc       |
 | -------------------- |:--------:|:---------:|:--------:|:------------:|
-| 300                  | 0.005    | 0.005     |  0.232   |  0.004       |
-| 300000               | 0.247    | 0.218     |  20.449  |  **0.124**   |
-| 3000000              | 19.724   | 2.056     | 213.206  |  **1.229**   |
-| 30000000             | 211.187  | 19.453    | 2534.004 |  **11.331**  |
+| 300                  | 0.00     | 0.00      |  0.25    |  0.00        |
+| 3K                   | 0.18     | 0.18      |  21.09   |  **0.11**    |
+| 3M                   | 1.78     | 1.90      |   ---    |  **1.11**    |
+| 30M                  | 17.92    | 18.15     |   ---    |  **10.83**   |
 
 ###Memory (Megabytes): Dishonest Casino HMM on Dice Sequence
 
@@ -57,10 +57,10 @@ The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usa
 
 | Sequence Length (bp) |   Mamot  | StochHMM      |  R-HMM   |  HMMoc   |
 | -------------------- |:--------:|:-------------:|:--------:|:--------:|
-| 300                  | 0.045    | 0.005         |  0.262   |  0.006   |
-| 300000               | 0.120    | **0.498**     |  34.896  |  1.452   |
-| 3000000              | 0.809    | **5.255**     | 369.684  |  15.241  |
-| 30000000             | 7.271    | **52.797**    |   ---    |  148.121 |
+| 300                  | 0.03     | 0.00          |  0.26    |  0.006   |
+| 300000               | 0.54     | **0.482**     |  34.66   |  1.452   |
+| 3000000              | 5.13     | **4.90**      |   ---    |  15.241  |
+| 30000000             | 53.22    | **58.42**     |   ---    |  148.121 |
 
 ###Memory (Megabytes): Dishonest Casino HMM on Dice Sequence
 
@@ -74,7 +74,7 @@ The programs Mamot, HMMoc, and StochHMM were compiled in Xcode 5.0.1. Memory usa
 
 *Note: Mamot is limited to 300,000bp and must be alphabetic.  If longer sequences are supplied they are split into 300K chunks and ran separately. The sequences were supplied as alphabetic (1=a, 2=b, 3=c, 4=d, 5=e, 6=f)*
 
-*Note: R-HMM was run from the command-line and memory was evaluated using gc() function.  (see RHMM script)*
+*Note: R-HMM was run from the command-line and memory was evaluated using gc() function. Missing values in Processing time were not evaluated.  A single run for these were:  Viterbi 3M (213.20sec), Viterbi 30M (2534.00sec), Posterior 3M (369.68sec) (see RHMM script)*
 
 
 #Comparison Results & Conclusions
