@@ -120,3 +120,20 @@ ACCEPTOR2: 1	[FUNCTION:	HMMER	TRACK:	SEQ	COMBINE_LABEL:	E	TO_LABEL:	N	SCALE:	0.4
 
 Anytime the ACCEPTOR2 transition was evaluated, it would also traceback to any State with a ```PATH_LABEL``` of "N". Then the sequence from track SEQ which corresponded to any States with the ```PATH_LABEL``` "E" would be combined. The function HMMER would then be called and be passed the complete SEQ sequence, the current position within the trellis being evaluated, the combined sequence and the total length of the traceback.  
 The returned value of the function would be scaled and that value would be applied(added in log space) to the set probability for transition to ACCEPTOR2 state of P(X) = 1; 
+
+
+####Computation Costs
+With the traditional HMM the emissions and transitions are based on a simple table lookup.  Within StochHMM the Lexical emissions and transitions are retrieved from a table.   When including a user-defined function the computation complexity can greatly increase depending upon you function.
+
+The basic lexical emissions retrieval routine calls a *lexical* class to retrieve the associated value from a table based upon some emission (0th or higher order).  In the case of Lexical emission, the emission is a character or word, with it's associated dependencies. Upon calculating the proper indices for the work and its dependencies, the *Lexical* class can retrieve them form the associated tableUpon retrieving the value for the emission the *lexical class* returns the value to *emission* class, which promptly combines this with any other emissions (by multiplication) (addition in log space.)   The same emission function calls the user-defined functions, which are expected to return a value in log space.
+
+Based upon the call to user-defined function, it can be expected that the complexity of the call could be less than the baseline or greater.   If for example, the user defined function is using the position and a table of emission values, it could be reduce the amount of computation below that used by the *Lexical* class.   However, if the user-defined function calls a function that has an larger computational complexity  the additional cost will be accrued at each call to the function.
+
+To minimize calls to the emissions and transition functions, the Viterbi algorithms have been designed to minimize the calls.  During the calculation of each position, StochHMM keeps track of what states are possible in the next step and which are not.   StochHMM only calls the function for those states which have a possible transition from previous state with a non-zero score.   This does come at a slight cost and we have made every effort to minimize the computational cost.   
+
+For example, in the Occasionally Dishones Casino model, StochHMM will still be keeping track of what states are possible.  Because there are only 2 states and they are completely connected, there isn't any improvement in speed using this optimization.   However, when working with a less connected model such as a 200-state gene model, where some paths are impossible for example (1st Codon to 3rd Codon), we can use the possible transitions to inform and limit our calls to the emissions.    Also, not all paths are possible because of emissions, for example if we've seen a *T* in the previous state, we don't need to visit the a state that describes the second position in the Start codon.  (Case where accepted start codon is ATG).
+This allows us to reduce the number of times that emissions or user-defined functions are called in less connected models.
+
+ 
+
+   
