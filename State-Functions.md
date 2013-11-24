@@ -3,6 +3,9 @@ State functions are user-defined functions that are called within a state to get
 
 The function passed to assigned in a StateFunc class object and passed to the model import function.   Only a single StateFunc can be passed to the model import.  If multiple functions need to be passed to the model, the functions need to be assigned to a single StateFunc object.
 
+(Note: State function values are returned in log space.   If a tag function or a function is part of a multiple emission, it will be combined with the corresponding type by multiplication (addition in log space).)
+
+
 ###Creating and Assigning StateFunc
 
 ```
