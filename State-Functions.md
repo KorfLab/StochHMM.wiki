@@ -132,11 +132,17 @@ The basic lexical emissions retrieval routine calls a *lexical* class to retriev
 
 Based upon the call to user-defined function, it can be expected that the complexity of the call could be less than the baseline or greater.   If for example, the user defined function is using the position and a table of emission values, it could be reduce the amount of computation below that used by the *Lexical* class.   However, if the user-defined function calls a function that has an larger computational complexity  the additional cost will be accrued at each call to the function.
 
-To minimize calls to the emissions and transition functions, the Viterbi algorithms have been designed to minimize the calls.  During the calculation of each position, StochHMM keeps track of what states are possible in the next step and which are not.   StochHMM only calls the function for those states which have a possible transition from previous state with a non-zero score.   This does come at a slight cost and we have made every effort to minimize the computational cost.   
+To theoretically calculate the savings or cost of your user-defined function for a worst-case scenario, you'll need to understand that the HMM could call your function approximately (length of sequence * number of states) times.
 
-For example, in the Occasionally Dishones Casino model, StochHMM will still be keeping track of what states are possible.  Because there are only 2 states and they are completely connected, there isn't any improvement in speed using this optimization.   However, when working with a less connected model such as a 200-state gene model, where some paths are impossible for example (1st Codon to 3rd Codon), we can use the possible transitions to inform and limit our calls to the emissions.    Also, not all paths are possible because of emissions, for example if we've seen a *T* in the previous state, we don't need to visit the a state that describes the second position in the Start codon.  (Case where accepted start codon is ATG).
+Cost = (lenght * states * user-defined_function_cost)
+
+
+To minimize calls to the emissions and transition functions, StochHMM has implemented some low-cost optimizations into the algorithms.  During the calculation of each position, StochHMM keeps track of what states are possible in the next step and which are not.   StochHMM only calls the function for those states which have a possible transition from previous state with a non-zero score. This does come at a slight cost and we have made every effort to minimize the computational cost.   
+
+For example, in the Occasionally Dishones Casino model, StochHMM will still be keeping track of what states are possible.  Because there are only 2 states and they are completely connected, there isn't any improvement in speed using this optimization.
+
+However, when working with a less connected model such as a 200-state gene model, where some paths are impossible for example (1st Codon to 3rd Codon), we can use the possible transitions to inform and limit our calls to the emissions.    Also, not all paths are possible because of emissions, for example if we've seen a *T* in the previous state, we don't need to visit the a state that describes the second position in the Start codon.  (Case where accepted start codon is ATG).
 This allows us to reduce the number of times that emissions or user-defined functions are called in less connected models.
 
- 
 
    
