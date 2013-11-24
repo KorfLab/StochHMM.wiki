@@ -134,7 +134,7 @@ Based upon the call to user-defined function, it can be expected that the comple
 
 To theoretically calculate the savings or cost of your user-defined function for a worst-case scenario, you'll need to understand that the HMM could call your function approximately (length of sequence * number of states) times.
 
-Cost = (lenght * states * user-defined_function_cost)
+Cost = (length of sequence * states * user-defined function cost)
 
 
 To minimize calls to the emissions and transition functions, StochHMM has implemented some low-cost optimizations into the algorithms.  During the calculation of each position, StochHMM keeps track of what states are possible in the next step and which are not.   StochHMM only calls the function for those states which have a possible transition from previous state with a non-zero score. This does come at a slight cost and we have made every effort to minimize the computational cost.   
