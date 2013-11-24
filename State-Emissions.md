@@ -5,6 +5,8 @@ Emissions must be defined after the Transition has been defined.
 
 The emissions under an HMM will output a value between 0 and 1.   However, emission values will not be checked.
 
+Multiple emissions will be combined in log space via addition in the emission subroutines.  (Note: Joint emissions are stored and retrieved as a single value for the emissions)  
+
 ##Lexical Emission
 
 
