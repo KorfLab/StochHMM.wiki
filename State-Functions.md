@@ -144,5 +144,10 @@ For example, in the Occasionally Dishones Casino model, StochHMM will still be k
 However, when working with a less connected model such as a 200-state gene model, where some paths are impossible for example (1st Codon to 3rd Codon), we can use the possible transitions to inform and limit our calls to the emissions.    Also, not all paths are possible because of emissions, for example if we've seen a *T* in the previous state, we don't need to visit the a state that describes the second position in the Start codon.  (Case where accepted start codon is ATG).
 This allows us to reduce the number of times that emissions or user-defined functions are called in less connected models.
 
+If your user-defined function comes at a high cost, you possibly address the cost by making sure that the function is called infrequently (this could be done by placement in the model).  Taking advantage of the fact that StochHMM won't evaluate the state unless it's predecessor is valid, the function would only be evaluated when it was necessary.
+
+If the function is costly and the model is such that it will be evaluated frequently, then it may be advantageous to precompute the values and integrate them using a simple user-defined function or emission/transitions.  
+
+
 
    
