@@ -35,6 +35,7 @@
 
 8. [C++ Library](wiki/C---Library)
 	1. [Example Code](wiki/Example-code)
+        2. [Import sequence from String](wiki/Sequence-from-String)
 	2. [StochHMM main explained](wiki/stochhmm-main)
 
 9. [Additional Resources](wiki/Additional-Resources)
